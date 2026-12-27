@@ -31,5 +31,6 @@ Clean, reward-free FTB Quests chapters for **Minecraft 1.21.1 (NeoForge)** cover
 - **Spore** 生物数值、机器机制与掉落来源整理自官方 Wiki（[fungalinfectionspore.wiki](https://www.fungalinfectionspore.wiki/)）以及 `spore_1.21.1_2.2.1c_neo.jar` 实测数据。
 
 ## 数据来源与致谢 / Credits
+- Generated & validated with assistance from **Antigravity** (AI coding assistant by Google DeepMind)
 - Fungal Infection: Spore Wiki: https://www.fungalinfectionspore.wiki/
 - FTB Quests: https://github.com/FTBTeam/FTB-Quests
