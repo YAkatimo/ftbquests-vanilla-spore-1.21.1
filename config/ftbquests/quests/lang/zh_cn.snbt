@@ -1,0 +1,411 @@
+{
+	chapter.423A11253C3933F7.title: "原版新纪元探索"
+	quest.6672177D22AA297C.title: "&6原版新纪元探索"
+	quest.6672177D22AA297C.quest_subtitle: "1.19 ~ 1.21 核心探索内容"
+	quest.6672177D22AA297C.quest_desc: ["覆盖 Minecraft 1.19（深暗之域）、1.20（考古与锻造模板）和 1.21（试炼密室与重锤）的全新探索内容。"]
+	quest.5AB14BAF1FA91A03.title: "幽匿块"
+	quest.5AB14BAF1FA91A03.quest_subtitle: "深暗之域 (1.19)"
+	quest.5AB14BAF1FA91A03.quest_desc: ["在主世界深层（Y < 0）寻找深暗之域群系。采集幽匿方块需要&b精准采集&r附魔，否则只会掉落经验。"]
+	quest.3FF6CED84A0F2FCC.title: "幽匿催发体"
+	quest.3FF6CED84A0F2FCC.quest_desc: ["当生物在幽匿催发体附近死亡时，它会吸收经验并将周围方块转化为幽匿系方块。"]
+	quest.2D5EB89136129F5D.title: "回响碎片"
+	quest.2D5EB89136129F5D.quest_desc: ["在&3远古城市&r的战利品箱中发现。用于合成可以指向你上次死亡地点的追溯指针。"]
+	quest.45EA21806F4BA9E9.title: "&3追溯指针"
+	quest.45EA21806F4BA9E9.quest_desc: ["用 8 个回响碎片围住 1 个指南针合成。它会始终指向你上次死亡的位置！"]
+	quest.11C087B6FD5EEA7F.title: "唱片碎片（5）"
+	quest.11C087B6FD5EEA7F.quest_desc: ["在远古城市的箱子中收集 9 个碎片，即可合成神秘的音乐唱片「5」。"]
+	quest.503568A4FC3F1355.title: "音乐唱片「5」"
+	quest.503568A4FC3F1355.quest_desc: ["一段充满神秘与压迫感的深暗之域录音。"]
+	quest.530313EF94EDD6D7.title: "&4击败监守者"
+	quest.530313EF94EDD6D7.quest_subtitle: "深暗之域霸主"
+	quest.530313EF94EDD6D7.quest_desc: ["触发幽匿尖啸体四次后召唤出的恐怖存在。拥有极高血量、音爆攻击和黑暗效果。"]
+	quest.6078853086199410.title: "刷子"
+	quest.6078853086199410.quest_subtitle: "考古系统 (1.20)"
+	quest.6078853086199410.quest_desc: ["用羽毛、铜锭和木棍合成。右键长按&e可疑的沙子/沙砾&r即可扫出隐藏宝物（注意别直接挖碎）。"]
+	quest.45F651C16C48A843.title: "饰纹陶罐"
+	quest.45F651C16C48A843.quest_desc: ["用 4 个陶片或红砖合成。陶片可通过刷扫古迹废墟、沙漠神殿、海底废墟获得。"]
+	quest.7964FB5A73752608.title: "&a嗅探兽蛋"
+	quest.7964FB5A73752608.quest_desc: ["在&3暖水海底废墟&r的可疑沙子中发现。放在苔藓块上可加快孵化速度！"]
+	quest.0837DB8BD24B3B32.title: "火把花种子"
+	quest.0837DB8BD24B3B32.quest_desc: ["由远古生物嗅探兽从泥土中嗅探刨出的远古种子。"]
+	quest.3CDCA433D5B611DD.title: "瓶子草荚果"
+	quest.3CDCA433D5B611DD.quest_desc: ["嗅探兽刨出的另一种远古植物，种下后会长成高大的瓶子草。"]
+	quest.1780CE7078C2B456.title: "试炼钥匙"
+	quest.1780CE7078C2B456.quest_subtitle: "试炼密室 (1.21)"
+	quest.1780CE7078C2B456.quest_desc: ["击败&6试炼刷怪笼&r的波次敌人后掉落，用于开启试炼密室中的&e宝库&r获取战利品。"]
+	quest.4F4353910AF9E57B.title: "击败旋风人"
+	quest.4F4353910AF9E57B.quest_desc: ["试炼密室中的特色元素怪物，会跳跃躲避并发射击退风弹。"]
+	quest.54C6429C5C021E2D.title: "旋风棒"
+	quest.54C6429C5C021E2D.quest_desc: ["由旋风人掉落，是制作风弹与重锤的核心材料。"]
+	quest.4AB44391C83899BF.title: "风弹"
+	quest.4AB44391C83899BF.quest_desc: ["可击退敌人或用于高空起跳（配合重锤使用威力巨大）。"]
+	quest.7061C2EFB00C5993.title: "不祥之瓶"
+	quest.7061C2EFB00C5993.quest_desc: ["喝下获得&5不祥之兆&r效果。进入试炼密室后会触发更困难的&d不祥试炼&r！"]
+	quest.1121952831442BAC.title: "&d不祥试炼钥匙"
+	quest.1121952831442BAC.quest_desc: ["通过不祥试炼刷怪笼获得，用于开启&d不祥宝库&r，有机会开出沉重核心。"]
+	quest.00E5E35E3E26E723.title: "&5沉重核心"
+	quest.00E5E35E3E26E723.quest_desc: ["仅从试炼密室的&d不祥宝库&r中低概率获得，是合成重锤的必备核心。"]
+	quest.320C218374181AF2.title: "&6重锤"
+	quest.320C218374181AF2.quest_subtitle: "下落高度越高伤害越恐怖"
+	quest.320C218374181AF2.quest_desc: ["用沉重核心 + 旋风棒合成。下落攻击会造成惊人伤害并抵消摔落伤害！推荐附魔：&d致密&r、&b风爆&r、&c破甲&r。"]
+	quest.171EC60765158DC2.title: "下界合金升级模板"
+	quest.171EC60765158DC2.quest_subtitle: "锻造模板 (1.20 / 1.21)"
+	quest.171EC60765158DC2.quest_desc: ["在&4堡垒遗迹&r中寻找。升级下界合金装备必须用到此模板（可用 7 颗钻石 + 下界岩在工作台复制）。"]
+	quest.662E442B7CFAE9CC.title: "涡流盔甲纹饰"
+	quest.662E442B7CFAE9CC.quest_desc: ["来自试炼密室的&d不祥宝库&r（1.21）。"]
+	quest.25EE237751B1A8BF.title: "镶铆盔甲纹饰"
+	quest.25EE237751B1A8BF.quest_desc: ["来自试炼密室的普通&e宝库&r（1.21）。"]
+	quest.7418759437543C4F.title: "监守盔甲纹饰"
+	quest.7418759437543C4F.quest_desc: ["来自&3远古城市&r宝箱。"]
+	quest.12640AEE42AF25A9.title: "静谧盔甲纹饰"
+	quest.12640AEE42AF25A9.quest_desc: ["来自&3远古城市&r宝箱（全游戏最稀有纹饰之一）。"]
+	quest.244A345217BDF07F.title: "哨兵盔甲纹饰"
+	quest.244A345217BDF07F.quest_desc: ["来自掠夺者前哨站。"]
+	quest.24B2F4427377A85C.title: "沙丘盔甲纹饰"
+	quest.24B2F4427377A85C.quest_desc: ["来自沙漠神殿。"]
+	quest.55B7FCCD4E6A7AAD.title: "海岸盔甲纹饰"
+	quest.55B7FCCD4E6A7AAD.quest_desc: ["来自沉船。"]
+	quest.6C8A50679425AA95.title: "荒野盔甲纹饰"
+	quest.6C8A50679425AA95.quest_desc: ["来自丛林神庙。"]
+	quest.2B59D073FC87A74D.title: "潮汐盔甲纹饰"
+	quest.2B59D073FC87A74D.quest_desc: ["击败海底神殿的远古守卫者掉落。"]
+	quest.702CACD60B70F386.title: "肋骨盔甲纹饰"
+	quest.702CACD60B70F386.quest_desc: ["来自下界要塞。"]
+	quest.00ADEF446BEEF808.title: "猪鼻盔甲纹饰"
+	quest.00ADEF446BEEF808.quest_desc: ["来自堡垒遗迹。"]
+	quest.3EE85BBA5A5080ED.title: "尖塔盔甲纹饰"
+	quest.3EE85BBA5A5080ED.quest_desc: ["来自末地城。"]
+	chapter.0B23E2869A741926.title: "真菌感染：孢子"
+	quest.5183EE200CE18A62.title: "&2初遇菌染者"
+	quest.5183EE200CE18A62.quest_subtitle: "真菌感染：孢子"
+	quest.5183EE200CE18A62.quest_desc: ["孢子感染会在世界中不断扩散并进化。击败一只&2菌染人类&r，开始收集样本并准备武装自己。"]
+	quest.67CE5322DB2FD056.title: "生物质"
+	quest.67CE5322DB2FD056.quest_desc: ["击杀各类菌染生物获得的基础素材，是整个模组制作与研究的核心原料。", "&b来源：&f8 生肉+任意身体部位合成 2 个；或破坏生物质块/肿瘤/菌囊获取；可用作孵化器与异常检测仪燃料。"]
+	quest.043A98DDBC5D709D.title: "生物质瘤"
+	quest.043A98DDBC5D709D.quest_desc: ["更凝聚的生物组织，用于合成高阶装备与试剂。"]
+	quest.72EB6A51E206272A.title: "突变纤维"
+	quest.72EB6A51E206272A.quest_desc: ["强韧的真菌纤维，是制作防护装备与防具的重要材料。", "&b掉落来源：&f几乎所有菌染体（除研究员）、进化体、超进化体、实验体、异常体、器官体、灾厄巨兽及器官 BCU 箱子。"]
+	quest.274127ABEC42F678.title: "&a活体核心"
+	quest.274127ABEC42F678.quest_desc: ["合成菌染武器、生物武装与重构设备的关键核心。"]
+	quest.289A59741F7420EB.title: "扫描器"
+	quest.289A59741F7420EB.quest_desc: ["&e用途：&f手持右键 32 格内的菌染生物，在聊天栏显示其名称、亚种、当前/最大生命值、生物质(击杀点数)、进化点数、是否连接蜂巢、威胁度与掉落物，并使其发光 1 秒。", "&a进阶技巧：&f副手拿&b书与笔&f扫描生物时，数据会自动写入书中！在背包里抓起扫描器右键菌染物品，还能查看物品简介。", "&7合成：3 聚合板 + 2 电路板 + 1 侦测器 + 1 拉杆。"]
+	quest.6EE424201CBDE23F.title: "&e手术台"
+	quest.6EE424201CBDE23F.quest_desc: ["&e用途：&fSpore 核心 4×4 合成台，用于制作所有菌染武器、护甲与配件（支持 JEI 查配方）。", "&a机制：&f所有配方必须放入缝合材料（线 / 神经 / 肌腱）；右侧 3 个催化剂槽可选放催化剂提升属性。", "&d特点：&f制作的装备默认有 10% 概率携带随机变异；点击右侧「三张纸」图标可打开血肉/重构护甲专属菜单。免疫菌染生物破坏。"]
+	quest.46C143D4AB31AD9B.title: "孵化器"
+	quest.46C143D4AB31AD9B.quest_desc: ["&e用途：&f&a菌染装备自动维修机！&f（只能修复 Spore 武器与护甲）", "&a用法：&f手持&b生物质&f右键充能（1 个生物质 = 250 点，上限 1000 点）；再右键放入受损的菌染装备，每 tick 消耗 1 点生物质回复 1 点耐久，空手右键取出。", "&7提示：潜行右键可打开内置教程；破坏后保留剩余生物质。免疫菌染生物破坏。"]
+	quest.7B49923149249927.title: "异常检测仪"
+	quest.7B49923149249927.quest_desc: ["&e用途：&f&6蜂巢思维 / 灾厄巨兽雷达&f（Proto Finder）。", "&a激活步骤：&f放置后需先右键装入 &b1 大脑 + 1 突变心脏 + 2 内脏&f，再用&b生物质&f充能（1 个 = 3000 点，上限 12000 点 / 10 分钟）。", "&a使用：&f激活后右键等待 10 秒，会吐出一张纸条显示最近的雏型蜂巢思维或灾厄巨兽的 X/Z 坐标（误差约 50 格内）。", "&c警告：&f有 &420% 概率反噬&f并暴露你的位置！运行期间周围 16 格玩家会获得疯狂效果。"]
+	quest.6158222F1BA8BCF6.title: "全球感应脉冲机"
+	quest.6158222F1BA8BCF6.quest_desc: ["&e用途：&f&5终极通关机器（T.G.P）——永久终止真菌感染的自然生成！&f", "&a激活步骤：&f合成后（4 铁块 + 2 电路板 + 1 玻璃 + 1 异常检测仪），先右键装入 &d母皇新质皮质碎片&f。", "&c启动条件：&f机器会检测当前维度是否还有存活的&c蜂巢思维（Hivemind）&f——必须先清理全部蜂巢思维才能激活！", "&6效果：&f启动后释放全局脉冲，永久关闭孢子生物的自然生成，随后机器会爆炸（威力 6.0，记得远离）。"]
+	quest.78DC9373663DBC4D.title: "防毒面具"
+	quest.78DC9373663DBC4D.quest_subtitle: "抵御空气中的孢子毒素"
+	quest.78DC9373663DBC4D.quest_desc: ["&e用途：&f戴在头部槽位时，&a免疫来自菌染生物与方块的自然孢子感染效果&f（药水/指令等强制施加的除外）。", "&7合成：5 黑色羊毛 + 2 海绵 + 1 铁锭（也产出于结构箱子）。"]
+	quest.792229A38B328905.title: "防护面罩"
+	quest.792229A38B328905.quest_desc: ["更实用的呼吸防护装备，适合长时间深入感染区作战。", "&b关键材料：&f需要「哨戒体之眼」（由哨戒体 Vigil、警戒观测体或挑战观测者突袭掉落）。"]
+	quest.6F94529AD521BC36.title: "&b急冻分配单元"
+	quest.6F94529AD521BC36.quest_subtitle: "遏制真菌扩散"
+	quest.6F94529AD521BC36.quest_desc: ["&e用途：&f&b基地防扩散 / 净化结界！&f（Cryogenic Dispensing Unit）", "&a用法：&f右键放入&b冰罐&f激活（1 个冰罐 = 运行 10 分钟）。每 10 秒在周围 &b20 格半径（41×41×41）&f内：", " - 将菌染方块与菌丝净化还原，把生物质块冻结；", " - 清除菌染植物、哨戒体、孢气瓶与触须；", " - 给范围内所有目标叠加&b无限层数的霜冻&f！", "&c注意：&f会被灾厄巨兽/蜂巢爆发堵塞（挖掉重放可恢复）；&5幽灵（Specter）&f会专门攻击它。"]
+	quest.51E2DA4330CA8C5C.title: "&b手持式低温注射器"
+	quest.51E2DA4330CA8C5C.quest_desc: ["&e用途：&f&b手持式低温注射器&f——对菌染生物的破甲神器！", "&a用法：&f背包有&b冰罐&f时右键充能（上限 25 燃料）。攻击菌染生物时 &b1 燃料 = 3 真实伤害（最高 75 点！）&f，无视护甲与伤害上限！", "&a特效：&f施加 8 秒霜冻 V，并切断被连接菌染生物的蜂巢链接。可用电路板在铁砧修复。"]
+	quest.09BDF1340403ACFC.title: "利爪"
+	quest.09BDF1340403ACFC.quest_desc: ["由利爪残片整理或击杀高阶菌染者获得。", "&b材料来源：&f由「利爪残片」合成。利爪残片掉落自进化体、超进化体、菌染幼体、菌主、幽灵、收割者、先兆者、蚀刃魔。"]
+	quest.6CAE7C56B49E4544.title: "菌壳板"
+	quest.6CAE7C56B49E4544.quest_desc: ["坚硬的甲质外壳，用于锻造菌壳护甲系列。", "&b材料来源：&f由「甲质残片」+ 突变纤维合成。甲质残片掉落自进化体、超进化体、窜扰者、菌主、幽灵、收割者、先兆者、菌染构造体、守护者、僭主体、蜂巢思维与灾厄巨兽。"]
+	quest.22365CBFF98E6E20.title: "聚合物"
+	quest.22365CBFF98E6E20.quest_desc: ["合成高强度复合材料的中间体。", "&b来源：&f2 糖 + 1 紫水晶粉末合成；烧炼后得到聚合板（Compound Plate）。"]
+	quest.26A6F6C5F8DA0F5D.title: "聚合板"
+	quest.26A6F6C5F8DA0F5D.quest_desc: ["高防御、高韧性的进阶装甲材料。", "&b来源：&f熔炉烧炼「聚合物」，或在各结构装备箱中搜刮获得。"]
+	quest.2EE529376D8A1E2C.title: "注射器"
+	quest.2EE529376D8A1E2C.quest_desc: ["&e用途：&f空注射器右键 17 种特定菌染生物可抽取&b血液样本&f（用于给武器/护甲附加强力变异）；在背包抓起右键已变异装备可移除变异。", "&7提示：潜行右键打开模组内置的血液样本与试剂教程！合成：3 铁粒 + 1 玻璃瓶。"]
+	quest.5897DA860DD18CFD.title: "注射枪"
+	quest.5897DA860DD18CFD.quest_desc: ["&e用途：&f远程注射枪，右键装填最多 &b4 支&f空注射器或血液样本。", "&a效果：&f发射空注射器命中可采样生物时有 &a50% 概率掉落血液样本&f；发射血液样本则会直接给目标施加对应药剂效果。可用力量附魔增伤，电路板修复。"]
+	quest.1C02AE3B865D111E.title: "进化注射器"
+	quest.1C02AE3B865D111E.quest_desc: ["蕴含进化因子的特殊针剂。"]
+	quest.11D00133DCE073F0.title: "突变注射器"
+	quest.11D00133DCE073F0.quest_desc: ["用于触发或研究更高阶突变的针剂。"]
+	quest.4B33A9C19546D25B.title: "菌染大剑"
+	quest.4B33A9C19546D25B.quest_desc: ["高单发伤害的近战重武器，可通过手术台进一步强化。"]
+	quest.27ED42BA177AD8F8.title: "菌染战戟"
+	quest.27ED42BA177AD8F8.quest_desc: ["兼具攻击距离与伤害的长柄武器。"]
+	quest.13B9431DB264A20C.title: "菌染巨镰"
+	quest.13B9431DB264A20C.quest_desc: ["适合清理成群低阶菌染者的挥砍武器。"]
+	quest.6DD2148EB7DC4E22.title: "生物链锯剑"
+	quest.6DD2148EB7DC4E22.quest_desc: ["&e用途：&f&e生物链锯剑&f——自带&6不可提升的抢夺 III&f！", "&a特效：&f攻击菌染生物时有概率直接「刮下」利爪残片、甲质残片、突变纤维、肿瘤等素材；右键尸体残骸有 30% 概率额外掉重构生物质。可用聚合板在铁砧修复。"]
+	quest.13E806503BCDF3BE.title: "菌染巨锤"
+	quest.13E806503BCDF3BE.quest_desc: ["势大力沉的钝击重锤。"]
+	quest.3E221E98C3839F3B.title: "菌染长弓"
+	quest.3E221E98C3839F3B.quest_desc: ["生物材质打造的远程弓箭。"]
+	quest.1456AA0BBD1FDE43.title: "菌染重弩"
+	quest.1456AA0BBD1FDE43.quest_desc: ["高穿透力的感染者重弩。"]
+	quest.25AF0833D3EE8D98.title: "菌染坚盾"
+	quest.25AF0833D3EE8D98.quest_desc: ["坚固的有机盾牌，可有效格挡攻击。"]
+	quest.711134B641746F07.title: "血肉头盔"
+	quest.711134B641746F07.quest_desc: ["血肉套装头部部件，可在手术台进一步改造。"]
+	quest.0A85B82175875DBF.title: "血肉胸甲"
+	quest.0A85B82175875DBF.quest_desc: ["血肉套装胸部部件。"]
+	quest.5669D0447404202B.title: "血肉护腿"
+	quest.5669D0447404202B.quest_desc: ["血肉套装腿部部件。"]
+	quest.4B9A7851BB00BFC5.title: "血肉靴子"
+	quest.4B9A7851BB00BFC5.quest_desc: ["血肉套装靴子部件。"]
+	quest.3CF1BCA76CD04555.title: "菌壳头盔"
+	quest.3CF1BCA76CD04555.quest_desc: ["菌壳重甲系列头部部件。"]
+	quest.71F5AF4F518304AF.title: "菌壳胸甲"
+	quest.71F5AF4F518304AF.quest_desc: ["菌壳重甲系列胸部部件。"]
+	quest.5BE26E7F758560D9.title: "菌壳护腿"
+	quest.5BE26E7F758560D9.quest_desc: ["菌壳重甲系列腿部部件。"]
+	quest.459079DEB11DE0EE.title: "菌壳靴子"
+	quest.459079DEB11DE0EE.quest_desc: ["菌壳重甲系列靴子部件。"]
+	quest.4B8BA7C45E1CD8E3.title: "菌翼"
+	quest.4B8BA7C45E1CD8E3.quest_desc: ["进阶生物飞行部件材料。"]
+	quest.1462EA00A6CAF0D0.title: "&d鞘翅[重构]"
+	quest.1462EA00A6CAF0D0.quest_desc: ["重构后的生物鞘翅，结合生存与机动性的终极翅膀！"]
+	quest.144B2CFDB3808376.title: "大脑"
+	quest.144B2CFDB3808376.quest_desc: ["来自高阶感染体的重要器官样本。", "&b掉落来源：&f菌染村民/女巫/掠夺者、各类进化体（激跃者/杀戮者/喷吐者/巫猎饕/瘴狩者/咆哮者/追迹者/蛮兽/导电者/卫道士/唤魔者）、林中鹿菌、邪菌术士、实验体、酿毒体、蜂巢思维与灾厄巨兽。"]
+	quest.7FCF004075B3C65B.title: "突变心脏"
+	quest.7FCF004075B3C65B.quest_desc: ["充满畸变生命力的核心器官。", "&b掉落来源：&f几乎所有菌染体（除研究员）、进化体、超进化体、实验体、异常体、器官体、灾厄巨兽及器官 BCU 箱子。"]
+	quest.78BB5D07004D825B.title: "&c融合心脏"
+	quest.78BB5D07004D825B.quest_desc: ["极具价值的终局生物核心材料。", "&b掉落来源（灾厄专属）：&f仅由&c强袭魔（Sieger）&f、&c菌械空堡（Hindenburg）&f、&c朽翼魔（Verfalldrache）&f掉落。"]
+	quest.231BF575E62241A7.title: "&5母皇新质皮质碎片"
+	quest.231BF575E62241A7.quest_desc: ["极其稀有的终极母皇掉落物，标志着你已经站到了感染链的最顶端。", "&b掉落来源（终局专属）：&f击败&5母皇（Matriarch）&f掉落。用于激活「全球感应脉冲机 (T.G.P)」永久终止感染生成。"]
+	quest.277BBCE10D1581F7.title: "&4击败审判者"
+	quest.277BBCE10D1581F7.quest_desc: ["极具威胁的高阶进化体之一，注意走位与防护。"]
+	quest.17D0726E1C3900EA.title: "&4击败菌械重炮"
+	quest.17D0726E1C3900EA.quest_desc: ["拥有恐怖远程轰炸能力的巨型灾厄实体。"]
+	quest.290413616F3201D8.title: "&4击败菌械空堡"
+	quest.290413616F3201D8.quest_desc: ["游荡于空中的庞大生物堡垒，务必带足远程火力！"]
+	chapter.3DBC1E564295CABB.title: "菌染生物图鉴"
+	quest.04FBA0CB30564CF2.title: "&a菌染冒险家"
+	quest.04FBA0CB30564CF2.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.04FBA0CB30564CF2.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f21 (x10.5 hearts)", "&9护甲值：&f2 (x1 bars)", "&4攻击力：&f4 (x2 hearts)", "&8实体 ID：spore:inf_player", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.1FB70EA532419DA4.title: "&a菌染僵尸村民"
+	quest.1FB70EA532419DA4.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.1FB70EA532419DA4.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_diseased_villager", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4B59B2D1DB080887.title: "&a菌染溺尸"
+	quest.4B59B2D1DB080887.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.4B59B2D1DB080887.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f16 (x8 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f5 (x2.5 hearts)", "&8实体 ID：spore:inf_drowned", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.74809F3EC64F4A7E.title: "&a菌染人类"
+	quest.74809F3EC64F4A7E.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.74809F3EC64F4A7E.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f15 (x7.5 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_human", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.700A4E1BB1975165.title: "&a菌染尸壳"
+	quest.700A4E1BB1975165.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.700A4E1BB1975165.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f21 (x10.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_husk", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.2D499CA7E6B4F389.title: "&a菌染掠夺者"
+	quest.2D499CA7E6B4F389.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.2D499CA7E6B4F389.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f2 (x1 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_pillager", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.64894DF899198E05.title: "&a菌染研究员"
+	quest.64894DF899198E05.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.64894DF899198E05.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_hazmat", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.6CEADD0C26BFA19A.title: "&a菌染村民"
+	quest.6CEADD0C26BFA19A.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.6CEADD0C26BFA19A.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_villager", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.60D5D3B8D1A48E2C.title: "&a菌染流浪商人"
+	quest.60D5D3B8D1A48E2C.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.60D5D3B8D1A48E2C.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:inf_wanderer", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.05AE6117B372AE8F.title: "&a菌染女巫"
+	quest.05AE6117B372AE8F.quest_subtitle: "基础菌染体 · 威胁：低"
+	quest.05AE6117B372AE8F.quest_desc: ["&7分类：&f基础菌染体  |  &7威胁度：&a低&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f4 (x2 hearts)", "&8实体 ID：spore:inf_witch", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4CB809B23F00FBC1.title: "&6深潜者"
+	quest.4CB809B23F00FBC1.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.4CB809B23F00FBC1.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f40 (x20 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:bloater", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.1B8B90D6CE83BB3C.title: "&6舔舐者"
+	quest.1B8B90D6CE83BB3C.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.1B8B90D6CE83BB3C.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f8 (x4 hearts)", "&8实体 ID：spore:braiomil", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.72BEC95C7141EA3F.title: "&6蛮兽"
+	quest.72BEC95C7141EA3F.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.72BEC95C7141EA3F.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f70 (x35 hearts)", "&9护甲值：&f15 (x7.5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:brute", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.2B15B92904147EC9.title: "&6冲锋者"
+	quest.2B15B92904147EC9.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.2B15B92904147EC9.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f55 (x27.5 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:charger", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.14FFFC1DDCE33809.title: "&6药剂师"
+	quest.14FFFC1DDCE33809.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.14FFFC1DDCE33809.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f30 (x15 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:chemist", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.726DE9EB46E5039C.title: "&6导电者"
+	quest.726DE9EB46E5039C.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.726DE9EB46E5039C.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:conductor", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.321A6C6A0D04938A.title: "&6石像鬼"
+	quest.321A6C6A0D04938A.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.321A6C6A0D04938A.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f8 (x4 hearts)", "&8实体 ID：spore:gargoyle", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.57D7DEBA1EA31A66.title: "&6瘴狩者"
+	quest.57D7DEBA1EA31A66.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.57D7DEBA1EA31A66.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f50 (x25 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f8 (x4 hearts)", "&8实体 ID：spore:gorgon", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.67D6A136F09C4357.title: "&6侵袭者"
+	quest.67D6A136F09C4357.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.67D6A136F09C4357.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f45 (x22.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f5 (x2.5 hearts)", "&8实体 ID：spore:griefer", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.40376B44DD73E716.title: "&6咆哮者"
+	quest.40376B44DD73E716.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.40376B44DD73E716.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f32 (x16 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f5 (x2.5 hearts)", "&8实体 ID：spore:howler", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.74D009E23FA62BAB.title: "&6酗酒者"
+	quest.74D009E23FA62BAB.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.74D009E23FA62BAB.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f30 (x15 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:inebriater", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.718C1D6CF8371E81.title: "&6菌染唤魔者"
+	quest.718C1D6CF8371E81.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.718C1D6CF8371E81.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:inf_evoker", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.26C7F9DCBA64D08F.title: "&6菌染卫道士"
+	quest.26C7F9DCBA64D08F.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.26C7F9DCBA64D08F.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f28 (x14 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:inf_vindicator", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.0CC71BFEA7F38FB8.title: "&6潜猎兽"
+	quest.0CC71BFEA7F38FB8.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.0CC71BFEA7F38FB8.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:jagd", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.75FAF8B6C4D044C6.title: "&6菌骑士"
+	quest.75FAF8B6C4D044C6.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.75FAF8B6C4D044C6.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f7 (x3.5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:knight", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.434D0502B416D08E.title: "&6激跃者"
+	quest.434D0502B416D08E.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.434D0502B416D08E.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f40 (x20 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f8 (x4 hearts)", "&8实体 ID：spore:leaper", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.06021C3CC90A9F2A.title: "&6恶涎者"
+	quest.06021C3CC90A9F2A.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.06021C3CC90A9F2A.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:mephitic", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.0EB21E52E3C87036.title: "&6菌水妖"
+	quest.0EB21E52E3C87036.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.0EB21E52E3C87036.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:naiad", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.21A1F26FCA1456C3.title: "&6纳克拉维"
+	quest.21A1F26FCA1456C3.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.21A1F26FCA1456C3.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f55 (x27.5 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:nuclea", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4CEE17466B197D04.title: "&6邪灵"
+	quest.4CEE17466B197D04.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.4CEE17466B197D04.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:busser", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4C24DEAF2A13C3BF.title: "&6守护者"
+	quest.4C24DEAF2A13C3BF.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.4C24DEAF2A13C3BF.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f50 (x25 hearts)", "&9护甲值：&f12 (x6 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:protector", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.16DC6E87CEC78B14.title: "&6食腐鹫"
+	quest.16DC6E87CEC78B14.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.16DC6E87CEC78B14.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:scavenger", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.53F228D8B0C6AB85.title: "&6杀戮者"
+	quest.53F228D8B0C6AB85.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.53F228D8B0C6AB85.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f2 (x1 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:slasher", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.07FE847B80F8838A.title: "&6喷吐者"
+	quest.07FE847B80F8838A.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.07FE847B80F8838A.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f15 (x7.5 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:spitter", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.198519A6D1D7D967.title: "&6追迹者"
+	quest.198519A6D1D7D967.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.198519A6D1D7D967.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f55 (x27.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:stalker", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.65647C961002C720.title: "&6荆刺者"
+	quest.65647C961002C720.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.65647C961002C720.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f40 (x20 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:thorn", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.0AD593815E6DB3D0.title: "&6巫猎饕"
+	quest.0AD593815E6DB3D0.quest_subtitle: "进化体 · 威胁：中-高"
+	quest.0AD593815E6DB3D0.quest_desc: ["&7分类：&f进化体  |  &7威胁度：&6中-高&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f4 (x2 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:volatile", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.278A37EE7FFA850E.title: "&c铁斧投手"
+	quest.278A37EE7FFA850E.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.278A37EE7FFA850E.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f80 (x40 hearts)", "&9护甲值：&f7 (x3.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:hvindicator", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.03118B5410E0D6AD.title: "&c狂战士"
+	quest.03118B5410E0D6AD.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.03118B5410E0D6AD.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f110 (x55 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:berserker", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.53A14FB6546A0C9C.title: "&c长舌魔"
+	quest.53A14FB6546A0C9C.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.53A14FB6546A0C9C.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f70 (x35 hearts)", "&9护甲值：&f5 (x2.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:brot", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4494E5FE759EFD84.title: "&c金刚兽"
+	quest.4494E5FE759EFD84.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.4494E5FE759EFD84.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f75 (x37.5 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:grober", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4786C0D9AC75E348.title: "&c邪菌术士"
+	quest.4786C0D9AC75E348.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.4786C0D9AC75E348.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f80 (x40 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:hevoker", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.5F9DD154F532383E.title: "&c坠狱兽"
+	quest.5F9DD154F532383E.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.5F9DD154F532383E.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f65 (x32.5 hearts)", "&9护甲值：&f7 (x3.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:hollen", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.51C407C21E11C757.title: "&c审判者"
+	quest.51C407C21E11C757.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.51C407C21E11C757.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f60 (x30 hearts)", "&9护甲值：&f7 (x3.5 bars) - 21 (x10.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:inquisitor", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.5CFD1317F3841709.title: "&c食人魔"
+	quest.5CFD1317F3841709.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.5CFD1317F3841709.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f100 (x50 hearts)", "&9护甲值：&f12 (x6 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:ogre", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.3B77789AA0FC0125.title: "&c林中鹿菌"
+	quest.3B77789AA0FC0125.quest_subtitle: "超进化体 · 威胁：极高"
+	quest.3B77789AA0FC0125.quest_desc: ["&7分类：&f超进化体  |  &7威胁度：&c极高&r", "&c生命值：&f75 (x30 hearts)", "&9护甲值：&f8 (x37.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:wendigo", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.1E3ECDA507C36F2E.title: "&c菌染憎恶"
+	quest.1E3ECDA507C36F2E.quest_subtitle: "实验体 · 威胁：高"
+	quest.1E3ECDA507C36F2E.quest_desc: ["&7分类：&f实验体  |  &7威胁度：&c高&r", "&c生命值：&f50 (x25 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:biobloob", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4EA476738FC967CC.title: "&c撕裂者"
+	quest.4EA476738FC967CC.quest_subtitle: "实验体 · 威胁：高"
+	quest.4EA476738FC967CC.quest_desc: ["&7分类：&f实验体  |  &7威胁度：&c高&r", "&c生命值：&f30 (x15 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f6 (x3 hearts)", "&8实体 ID：spore:lacerator", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.42F874E8E1803530.title: "&c疫病者"
+	quest.42F874E8E1803530.quest_subtitle: "实验体 · 威胁：高"
+	quest.42F874E8E1803530.quest_desc: ["&7分类：&f实验体  |  &7威胁度：&c高&r", "&c生命值：&f15 (x7.5 hearts)", "&9护甲值：&f5 (x2.5 bars)", "&4攻击力：&f5 (x2.5 hearts)", "&8实体 ID：spore:plagued", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.514ADF963DB7E7F5.title: "&c畸尾婴"
+	quest.514ADF963DB7E7F5.quest_subtitle: "实验体 · 威胁：高"
+	quest.514ADF963DB7E7F5.quest_desc: ["&7分类：&f实验体  |  &7威胁度：&c高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f5 (x2.5 bars)", "&4攻击力：&f7 (x3.5 hearts)", "&8实体 ID：spore:saugling", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.38816197888A3EC2.title: "&a菌染幼体"
+	quest.38816197888A3EC2.quest_subtitle: "异常体 · 威胁：低"
+	quest.38816197888A3EC2.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&a低&r", "&c生命值：&f12 (x6 hearts)", "&9护甲值：&f1 (x0.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:bairn", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.34B6315F8F166971.title: "&6菌主"
+	quest.34B6315F8F166971.quest_subtitle: "异常体 · 威胁：中-高"
+	quest.34B6315F8F166971.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&6中-高&r", "&c生命值：&f70 (x35 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:gastgaber", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.040BEF61796BD2EC.title: "&7幻型魔"
+	quest.040BEF61796BD2EC.quest_subtitle: "异常体 · 威胁：未知"
+	quest.040BEF61796BD2EC.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&7未知&r", "&c生命值：&f10 (x5 hearts)", "&9护甲值：&f0 (x0 bars)", "&4攻击力：&f1 (x0.5 hearts)", "&8实体 ID：spore:illusion", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.538C3160589D53F3.title: "&7菌染构造体"
+	quest.538C3160589D53F3.quest_subtitle: "异常体 · 威胁：未知"
+	quest.538C3160589D53F3.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&7未知&r", "&c生命值：&f60 (x30 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f15 (x7.5 hearts)", "&8实体 ID：spore:inf_contruct", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.2D91A32BC956F030.title: "&7收割者"
+	quest.2D91A32BC956F030.quest_subtitle: "异常体 · 威胁：未知"
+	quest.2D91A32BC956F030.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&7未知&r", "&c生命值：&f80 (x40 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:reaper", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.58B57B76E5822782.title: "&6窜扰者"
+	quest.58B57B76E5822782.quest_subtitle: "异常体 · 威胁：中-高"
+	quest.58B57B76E5822782.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&6中-高&r", "&c生命值：&f25 (x12.5 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:scamper", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.31ABF986D304CD58.title: "&7幽灵"
+	quest.31ABF986D304CD58.quest_subtitle: "异常体 · 威胁：未知"
+	quest.31ABF986D304CD58.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&7未知&r", "&c生命值：&f70 (x35 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:specter", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.1106B420A66B9E8F.title: "&7先兆者"
+	quest.1106B420A66B9E8F.quest_subtitle: "异常体 · 威胁：未知"
+	quest.1106B420A66B9E8F.quest_desc: ["&7分类：&f异常体  |  &7威胁度：&7未知&r", "&c生命值：&f110 (x55 hearts)", "&9护甲值：&f8 (x4 bars)", "&4攻击力：&f12 (x6 hearts)", "&8实体 ID：spore:vanguard", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.196B7411E86EE187.title: "&7酿毒体"
+	quest.196B7411E86EE187.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.196B7411E86EE187.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f80 (x40 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:braurei", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.6FB156EC331D45D2.title: "&7妄念体"
+	quest.6FB156EC331D45D2.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.6FB156EC331D45D2.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f35 (x17.5 hearts)", "&9护甲值：&f2 (x1 bar)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:delusioner", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.45071B1DBE2187D8.title: "&7蜂巢肿瘤"
+	quest.45071B1DBE2187D8.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.45071B1DBE2187D8.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f50 (x25 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:hivetumor", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.72B75DEBD1B60293.title: "&7菌囊"
+	quest.72B75DEBD1B60293.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.72B75DEBD1B60293.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f1 (x0.5 hearts)", "&9护甲值：&f未知", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:mound", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.79AE651A4C2950D4.title: "&7雏型蜂巢思维"
+	quest.79AE651A4C2950D4.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.79AE651A4C2950D4.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f100 (x50 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f20 (x10 hearts)", "&8实体 ID：spore:proto", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.37E622025C85B241.title: "&7拥孢体"
+	quest.37E622025C85B241.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.37E622025C85B241.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f70 (x35 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f10 (x5 hearts)", "&8实体 ID：spore:umarmed", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4663CFAEBB70C346.title: "&7僭主体"
+	quest.4663CFAEBB70C346.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.4663CFAEBB70C346.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f60 (x30 hearts)", "&9护甲值：&f6 (x3 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:usurper", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.557487B87425FD43.title: "&7保育体"
+	quest.557487B87425FD43.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.557487B87425FD43.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f20 (x10 hearts)", "&9护甲值：&f2 (x1 bar)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:verva", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.7C467372D544F024.title: "&7哨戒体"
+	quest.7C467372D544F024.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.7C467372D544F024.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f60 (x30 hearts)", "&9护甲值：&f5 (x2.5 bars)", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:vigil", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.66FB44C52BB3D350.title: "&7灾厄重构体"
+	quest.66FB44C52BB3D350.quest_subtitle: "器官体 · 威胁：Variable"
+	quest.66FB44C52BB3D350.quest_desc: ["&7分类：&f器官体  |  &7威胁度：&7Variable&r", "&c生命值：&f未知", "&9护甲值：&f未知", "&4攻击力：&f特殊/见游戏内", "&8实体 ID：spore:reconstructor", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.2F554D98B2E91226.title: "&7凝袭魔"
+	quest.2F554D98B2E91226.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.2F554D98B2E91226.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f350 (x175 hearts)", "&9护甲值：&f3.75 (x1.875 bars)", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f100 (x50 hearts)", "&8实体 ID：spore:gazenbreacher", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4234AF2DEF33B60F.title: "&7沉渊魔"
+	quest.4234AF2DEF33B60F.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.4234AF2DEF33B60F.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f400 (x200 hearts)", "&9护甲值：&f未知", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f100 (x50 hearts)", "&8实体 ID：spore:kraken", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.16BCC16DE4B0237D.title: "&7菌械空堡"
+	quest.16BCC16DE4B0237D.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.16BCC16DE4B0237D.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f400 (x200 hearts)", "&9护甲值：&f5 (x2.5 bars)", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f40 (x20 hearts)", "&8实体 ID：spore:hindenburg", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.06F4B5C78D87BEE2.title: "&7噬袭魔"
+	quest.06F4B5C78D87BEE2.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.06F4B5C78D87BEE2.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f250 (x125 hearts)", "&9护甲值：&f25 (x12.5 bars)", "&4攻击力：&f20 (x10 hearts)", "&8实体 ID：spore:hohlfresser", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.14DF1771A0B3F97D.title: "&7菌械重炮"
+	quest.14DF1771A0B3F97D.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.14DF1771A0B3F97D.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f500 (x250 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f15 (x7.5 hearts)", "&8实体 ID：spore:howitzer", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.516B461E76F242AB.title: "&7破舰魔"
+	quest.516B461E76F242AB.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.516B461E76F242AB.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f450 (x225 hearts)", "&9护甲值：&f未知", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f100 (x50 hearts)", "&8实体 ID：spore:leviathan", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.0C19FD91B774A9CE.title: "&7强袭魔"
+	quest.0C19FD91B774A9CE.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.0C19FD91B774A9CE.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f300 (x150 hearts)", "&9护甲值：&f6.25 (x3.125 bars)", "&4攻击力：&f0 (x0 hearts)", "&6单次伤害上限：&f70 (x35 hearts)", "&8实体 ID：spore:sieger", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.0E01F214EFEA7392.title: "&7蚀刃魔"
+	quest.0E01F214EFEA7392.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.0E01F214EFEA7392.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f200 (x100 hearts)", "&9护甲值：&f10 (x5 bars)", "&4攻击力：&f35 (x17.5 hearts)", "&8实体 ID：spore:stahl", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.7815178EC7AB3B6B.title: "&7朽翼魔"
+	quest.7815178EC7AB3B6B.quest_subtitle: "灾厄巨兽 · 威胁：RUN"
+	quest.7815178EC7AB3B6B.quest_desc: ["&7分类：&f灾厄巨兽  |  &7威胁度：&7RUN&r", "&c生命值：&f300 (x150 hearts)", "&9护甲值：&f3 (x1.5 bars)", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&f50 (x25 hearts)", "&8实体 ID：spore:verfall", "&8数据来源：fungalinfectionspore.wiki"]
+	quest.4353547EEF01DC3B.title: "&7母皇"
+	quest.4353547EEF01DC3B.quest_subtitle: "神性母皇 · 威胁：Variable"
+	quest.4353547EEF01DC3B.quest_desc: ["&7分类：&f神性母皇  |  &7威胁度：&7Variable&r", "&c生命值：&fN/A (xN/A hearts)", "&9护甲值：&fN/A (xN/A bars)", "&4攻击力：&f特殊/见游戏内", "&6单次伤害上限：&fN/A (xN/A hearts)", "&8实体 ID：spore:matriarch", "&8数据来源：fungalinfectionspore.wiki"]
+}

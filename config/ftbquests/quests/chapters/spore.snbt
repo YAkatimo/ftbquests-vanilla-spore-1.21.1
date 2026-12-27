@@ -1,0 +1,587 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spore"
+	group: ""
+	icon: {
+		id: "spore:living_core"
+	}
+	id: "0B23E2869A741926"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "spore:biomass" }
+			id: "5183EE200CE18A62"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				entity: "spore:inf_human"
+				id: "2EC8BA7B02C2AC7D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "67CE5322DB2FD056"
+			shape: "circle"
+			tasks: [{
+				id: "373F7478181E0990"
+				item: { count: 1, id: "spore:biomass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["67CE5322DB2FD056"]
+			id: "043A98DDBC5D709D"
+			shape: "circle"
+			tasks: [{
+				id: "270D7B463E9DD33B"
+				item: { count: 1, id: "spore:biomass_lump" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["67CE5322DB2FD056"]
+			id: "72EB6A51E206272A"
+			shape: "circle"
+			tasks: [{
+				id: "2BE22DC312B3DDBF"
+				item: { count: 1, id: "spore:mutated_fiber" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["67CE5322DB2FD056"]
+			id: "274127ABEC42F678"
+			shape: "diamond"
+			tasks: [{
+				id: "1A81D8FE0B929A0B"
+				item: { count: 1, id: "spore:living_core" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["67CE5322DB2FD056"]
+			id: "289A59741F7420EB"
+			shape: "circle"
+			tasks: [{
+				id: "2EE9ABA6EEE05A76"
+				item: { count: 1, id: "spore:scanner" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["289A59741F7420EB"]
+			id: "6EE424201CBDE23F"
+			shape: "rsquare"
+			tasks: [{
+				id: "6B7600FE16E8431E"
+				item: { count: 1, id: "spore:surgery_table" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6EE424201CBDE23F"]
+			id: "46C143D4AB31AD9B"
+			shape: "circle"
+			tasks: [{
+				id: "5D49EB8B04D0F064"
+				item: { count: 1, id: "spore:incubator" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.2d
+		}
+		{
+			dependencies: ["6EE424201CBDE23F"]
+			id: "7B49923149249927"
+			shape: "circle"
+			tasks: [{
+				id: "53A5D64FC126A88C"
+				item: { count: 1, id: "spore:zoaholic" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7B49923149249927"]
+			id: "6158222F1BA8BCF6"
+			shape: "circle"
+			tasks: [{
+				id: "79FEB9AA45D545A6"
+				item: { count: 1, id: "spore:tod" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: -3.2d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "78DC9373663DBC4D"
+			shape: "circle"
+			tasks: [{
+				id: "43145F572521B2A4"
+				item: { count: 1, id: "spore:gas_mask" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78DC9373663DBC4D"]
+			id: "792229A38B328905"
+			shape: "circle"
+			tasks: [{
+				id: "11D38B34CB304EC7"
+				item: { count: 1, id: "spore:respirator" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["78DC9373663DBC4D"]
+			id: "6F94529AD521BC36"
+			shape: "rsquare"
+			tasks: [{
+				id: "206844C41CA55AB9"
+				item: { count: 1, id: "spore:cdu" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["6F94529AD521BC36"]
+			id: "51E2DA4330CA8C5C"
+			shape: "circle"
+			tasks: [{
+				id: "32B0BAEF368D0D57"
+				item: { count: 1, id: "spore:pci" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "09BDF1340403ACFC"
+			shape: "circle"
+			tasks: [{
+				id: "08D7411B1FF25690"
+				item: { count: 1, id: "spore:claw" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "6CAE7C56B49E4544"
+			shape: "circle"
+			tasks: [{
+				id: "64320166F1FE7DA4"
+				item: { count: 1, id: "spore:armor_plate" }
+				type: "item"
+			}]
+			x: -2.8d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6CAE7C56B49E4544"]
+			id: "22365CBFF98E6E20"
+			shape: "circle"
+			tasks: [{
+				id: "3F7BCE1A595213B0"
+				item: { count: 1, id: "spore:compound" }
+				type: "item"
+			}]
+			x: -4.1d
+			y: 3.0d
+		}
+		{
+			dependencies: ["22365CBFF98E6E20"]
+			id: "26A6F6C5F8DA0F5D"
+			shape: "circle"
+			tasks: [{
+				id: "7BF4E01AA4B3FC4A"
+				item: { count: 1, id: "spore:compound_plate" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "2EE529376D8A1E2C"
+			shape: "circle"
+			tasks: [{
+				id: "0E11B524761F65F1"
+				item: { count: 1, id: "spore:syringe" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.3d
+		}
+		{
+			dependencies: ["2EE529376D8A1E2C"]
+			id: "5897DA860DD18CFD"
+			shape: "circle"
+			tasks: [{
+				id: "56D3F8A5FEF5E194"
+				item: { count: 1, id: "spore:syringe_gun" }
+				type: "item"
+			}]
+			x: -2.8d
+			y: 4.3d
+		}
+		{
+			dependencies: ["5897DA860DD18CFD"]
+			id: "1C02AE3B865D111E"
+			shape: "circle"
+			tasks: [{
+				id: "54D7D08B7979EDDC"
+				item: { count: 1, id: "spore:evo_syringe" }
+				type: "item"
+			}]
+			x: -4.1d
+			y: 4.3d
+		}
+		{
+			dependencies: ["1C02AE3B865D111E"]
+			id: "11D00133DCE073F0"
+			shape: "circle"
+			tasks: [{
+				id: "31A737528DC655B0"
+				item: { count: 1, id: "spore:mutation_syringe" }
+				type: "item"
+			}]
+			x: -5.4d
+			y: 4.3d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "4B33A9C19546D25B"
+			shape: "circle"
+			tasks: [{
+				id: "6AD24863BB7EE7CD"
+				item: { count: 1, id: "spore:greatsword" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -2.5d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "27ED42BA177AD8F8"
+			shape: "circle"
+			tasks: [{
+				id: "308A8A6F8755E8FA"
+				item: { count: 1, id: "spore:halberd" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "13B9431DB264A20C"
+			shape: "circle"
+			tasks: [{
+				id: "63327210329199BF"
+				item: { count: 1, id: "spore:scythe" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: -2.5d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "6DD2148EB7DC4E22"
+			shape: "circle"
+			tasks: [{
+				id: "66B2E52511EA8E1B"
+				item: { count: 1, id: "spore:reaver" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: -2.5d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "13E806503BCDF3BE"
+			shape: "circle"
+			tasks: [{
+				id: "47A688A516CEA17D"
+				item: { count: 1, id: "spore:maul" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: -1.3d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "3E221E98C3839F3B"
+			shape: "circle"
+			tasks: [{
+				id: "57504090C33E3C6C"
+				item: { count: 1, id: "spore:infected_bow" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.3d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "1456AA0BBD1FDE43"
+			shape: "circle"
+			tasks: [{
+				id: "340451E8185D480D"
+				item: { count: 1, id: "spore:infected_crossbow" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: -1.3d
+		}
+		{
+			dependencies: ["274127ABEC42F678"]
+			id: "25AF0833D3EE8D98"
+			shape: "circle"
+			tasks: [{
+				id: "57C9D93E85161A20"
+				item: { count: 1, id: "spore:shield" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: -1.3d
+		}
+		{
+			dependencies: ["72EB6A51E206272A"]
+			id: "711134B641746F07"
+			shape: "circle"
+			tasks: [{
+				id: "096F5783BA217B03"
+				item: { count: 1, id: "spore:living_helmet" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72EB6A51E206272A"]
+			id: "0A85B82175875DBF"
+			shape: "circle"
+			tasks: [{
+				id: "606417F586CD4B21"
+				item: { count: 1, id: "spore:living_chest" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72EB6A51E206272A"]
+			id: "5669D0447404202B"
+			shape: "circle"
+			tasks: [{
+				id: "5BA808F1A5925034"
+				item: { count: 1, id: "spore:living_pants" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 0.5d
+		}
+		{
+			dependencies: ["72EB6A51E206272A"]
+			id: "4B9A7851BB00BFC5"
+			shape: "circle"
+			tasks: [{
+				id: "5E591CF08265A1CA"
+				item: { count: 1, id: "spore:living_boots" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6CAE7C56B49E4544"]
+			id: "3CF1BCA76CD04555"
+			shape: "circle"
+			tasks: [{
+				id: "56D920E372CE2E41"
+				item: { count: 1, id: "spore:plated_helmet" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 1.8d
+		}
+		{
+			dependencies: ["6CAE7C56B49E4544"]
+			id: "71F5AF4F518304AF"
+			shape: "circle"
+			tasks: [{
+				id: "4EF343C066CC37B3"
+				item: { count: 1, id: "spore:plated_chest" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.8d
+		}
+		{
+			dependencies: ["6CAE7C56B49E4544"]
+			id: "5BE26E7F758560D9"
+			shape: "circle"
+			tasks: [{
+				id: "66D992293A5F13F0"
+				item: { count: 1, id: "spore:plated_pants" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 1.8d
+		}
+		{
+			dependencies: ["6CAE7C56B49E4544"]
+			id: "459079DEB11DE0EE"
+			shape: "circle"
+			tasks: [{
+				id: "768E4800A4A20BDA"
+				item: { count: 1, id: "spore:plated_boots" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.8d
+		}
+		{
+			dependencies: ["0A85B82175875DBF"]
+			id: "4B8BA7C45E1CD8E3"
+			shape: "circle"
+			tasks: [{
+				id: "55965B2F716B2463"
+				item: { count: 1, id: "spore:r_wing" }
+				type: "item"
+			}]
+			x: 7.8d
+			y: 1.1d
+		}
+		{
+			dependencies: ["4B8BA7C45E1CD8E3"]
+			id: "1462EA00A6CAF0D0"
+			shape: "diamond"
+			tasks: [{
+				id: "27C04D10CC512342"
+				item: { count: 1, id: "spore:r_elytron" }
+				type: "item"
+			}]
+			x: 9.2d
+			y: 1.1d
+		}
+		{
+			dependencies: ["5183EE200CE18A62"]
+			id: "144B2CFDB3808376"
+			shape: "circle"
+			tasks: [{
+				id: "19AA0DF2537AC027"
+				item: { count: 1, id: "spore:cerebrum" }
+				type: "item"
+			}]
+			x: 2.8d
+			y: 3.5d
+		}
+		{
+			dependencies: ["144B2CFDB3808376"]
+			id: "7FCF004075B3C65B"
+			shape: "circle"
+			tasks: [{
+				id: "633F4358841A4E2B"
+				item: { count: 1, id: "spore:mutated_heart" }
+				type: "item"
+			}]
+			x: 4.2d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7FCF004075B3C65B"]
+			id: "78BB5D07004D825B"
+			shape: "diamond"
+			tasks: [{
+				id: "4BB302EFEAD61859"
+				item: { count: 1, id: "spore:amalgamated_heart" }
+				type: "item"
+			}]
+			x: 5.6d
+			y: 3.5d
+		}
+		{
+			dependencies: ["78BB5D07004D825B"]
+			id: "231BF575E62241A7"
+			shape: "hexagon"
+			tasks: [{
+				id: "599B081FD21F0B8A"
+				item: { count: 1, id: "spore:matriarch_neocortex_fragment" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["144B2CFDB3808376"]
+			icon: { id: "spore:halberd" }
+			id: "277BBCE10D1581F7"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:inquisitor"
+				id: "2DEA3AC4BAFA2607"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 4.9d
+		}
+		{
+			dependencies: ["277BBCE10D1581F7"]
+			icon: { id: "spore:bile_tumor" }
+			id: "17D0726E1C3900EA"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:howitzer"
+				id: "180C71EEF907C8CE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 4.9d
+		}
+		{
+			dependencies: ["17D0726E1C3900EA"]
+			icon: { id: "spore:r_wing" }
+			id: "290413616F3201D8"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:hindenburg"
+				id: "539EEFBB6423D5CB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 4.9d
+		}
+	]
+}

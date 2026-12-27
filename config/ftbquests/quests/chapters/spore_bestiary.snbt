@@ -1,0 +1,1039 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "spore_bestiary"
+	group: ""
+	icon: {
+		id: "spore:scanner"
+	}
+	id: "3DBC1E564295CABB"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			icon: { id: "spore:inf_player_spawnegg" }
+			id: "04FBA0CB30564CF2"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_player"
+				id: "682E25E17B48DB5E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_diseased_villager_spawnegg" }
+			id: "1FB70EA532419DA4"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_diseased_villager"
+				id: "30ACB51047920DAF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_drowned_spawnegg" }
+			id: "4B59B2D1DB080887"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_drowned"
+				id: "65F00370BC098182"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:biomass" }
+			id: "74809F3EC64F4A7E"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_human"
+				id: "354EED8898FA9C37"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_husk_spawnegg" }
+			id: "700A4E1BB1975165"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_husk"
+				id: "763CE963A02CDB8F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_pillager_spawnegg" }
+			id: "2D499CA7E6B4F389"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_pillager"
+				id: "744FD4CF6CE91E10"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_hazmat_spawnegg" }
+			id: "64894DF899198E05"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_hazmat"
+				id: "440451A63B48549F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_villager_spawnegg" }
+			id: "6CEADD0C26BFA19A"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_villager"
+				id: "29B781A7857857F0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_wanderer_spawnegg" }
+			id: "60D5D3B8D1A48E2C"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_wanderer"
+				id: "2DDEB4F2D1447223"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:inf_witch_spawnegg" }
+			id: "05AE6117B372AE8F"
+			shape: "circle"
+			tasks: [{
+				entity: "spore:inf_witch"
+				id: "790651C228BA2E4E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.6d
+			y: 0.0d
+		}
+		{
+			icon: { id: "spore:bloater_spawnegg" }
+			id: "4CB809B23F00FBC1"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:bloater"
+				id: "5622897ABBF2D967"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:braio_spawnegg" }
+			id: "1B8B90D6CE83BB3C"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:braiomil"
+				id: "69E2913C1BAB6472"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:brute_spawnegg" }
+			id: "72BEC95C7141EA3F"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:brute"
+				id: "3B47A016D43C31A1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:charger_spawnegg" }
+			id: "2B15B92904147EC9"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:charger"
+				id: "6FBDC8DF96B76DC4"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:chemist_spawnegg" }
+			id: "14FFFC1DDCE33809"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:chemist"
+				id: "70629B011BAA7ED9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:conductor_spawnegg" }
+			id: "726DE9EB46E5039C"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:conductor"
+				id: "1F90F6D7CE5A9E4D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:garg_spawnegg" }
+			id: "321A6C6A0D04938A"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:gargoyle"
+				id: "3919383333362E25"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:gorgon_spawnegg" }
+			id: "57D7DEBA1EA31A66"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:gorgon"
+				id: "20AFE19C07F296C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:griefer_spawnegg" }
+			id: "67D6A136F09C4357"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:griefer"
+				id: "57583542A734A96C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:howler_spawnegg" }
+			id: "40376B44DD73E716"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:howler"
+				id: "528A9FCFE0C9D54D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.6d
+			y: 2.0d
+		}
+		{
+			icon: { id: "spore:inebriater_spawnegg" }
+			id: "74D009E23FA62BAB"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:inebriater"
+				id: "222AA98F79072EBA"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:inf_evo_spawnegg" }
+			id: "718C1D6CF8371E81"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:inf_evoker"
+				id: "5E137F4F90C0DD76"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:inf_vind_spawnegg" }
+			id: "26C7F9DCBA64D08F"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:inf_vindicator"
+				id: "19F8A71D186673EF"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:jagd_spawnegg" }
+			id: "0CC71BFEA7F38FB8"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:jagd"
+				id: "2727D0023CA33EE6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:knight_spawnegg" }
+			id: "75FAF8B6C4D044C6"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:knight"
+				id: "2DB55B74816E0DCD"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:leaper_spawnegg" }
+			id: "434D0502B416D08E"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:leaper"
+				id: "47B932C224E068B2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:meph_spawnegg" }
+			id: "06021C3CC90A9F2A"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:mephitic"
+				id: "31E3928802FEA894"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:naiad_spawnegg" }
+			id: "0EB21E52E3C87036"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:naiad"
+				id: "2F4E3C2CE86D29C3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:nuclea_spawnegg" }
+			id: "21A1F26FCA1456C3"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:nuclea"
+				id: "081DBEF513A074A8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:busser_spawnegg" }
+			id: "4CEE17466B197D04"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:busser"
+				id: "66D57C4C31C724B7"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.6d
+			y: 3.4d
+		}
+		{
+			icon: { id: "spore:prot_spawnegg" }
+			id: "4C24DEAF2A13C3BF"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:protector"
+				id: "6283538E795130B1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:scavenger_spawnegg" }
+			id: "16DC6E87CEC78B14"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:scavenger"
+				id: "0962725138F486F8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:slasher_spawnegg" }
+			id: "53F228D8B0C6AB85"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:slasher"
+				id: "73D4C5F976297D1A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:spitter_spawnegg" }
+			id: "07FE847B80F8838A"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:spitter"
+				id: "046BC7DCA07CBFE1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:stalker_spawnegg" }
+			id: "198519A6D1D7D967"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:stalker"
+				id: "1E62C4B33CBB566E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:thorn_spawnegg" }
+			id: "65647C961002C720"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:thorn"
+				id: "339C1746A4520B4C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:volatile_spawnegg" }
+			id: "0AD593815E6DB3D0"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:volatile"
+				id: "332C971414E26FF5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 4.8d
+		}
+		{
+			icon: { id: "spore:hvindicator_spawnegg" }
+			id: "278A37EE7FFA850E"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:hvindicator"
+				id: "49AD9AE759137E69"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:berserker_spawnegg" }
+			id: "03118B5410E0D6AD"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:berserker"
+				id: "65BC4E01C0A851EE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:brotkatze_spawnegg" }
+			id: "53A14FB6546A0C9C"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:brot"
+				id: "34BE9814D031700A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:groberfub_spawnegg" }
+			id: "4494E5FE759EFD84"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:grober"
+				id: "3BC3B7D184A104C9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:hevoker_spawnegg" }
+			id: "4786C0D9AC75E348"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:hevoker"
+				id: "4DE484D340926AC3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:hollen_spawnegg" }
+			id: "5F9DD154F532383E"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:hollen"
+				id: "4D67F8C6BEEF3B16"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:inquisitor_spawnegg" }
+			id: "51C407C21E11C757"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:inquisitor"
+				id: "745489817D8EA194"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:ogre_spawnegg" }
+			id: "5CFD1317F3841709"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:ogre"
+				id: "34CD0D3CDAD0054C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:wendigo_spawnegg" }
+			id: "3B77789AA0FC0125"
+			shape: "hexagon"
+			tasks: [{
+				entity: "spore:wendigo"
+				id: "41AB862A2E81C3C6"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 6.5d
+		}
+		{
+			icon: { id: "spore:biobloob_spawnegg" }
+			id: "1E3ECDA507C36F2E"
+			shape: "diamond"
+			tasks: [{
+				entity: "spore:biobloob"
+				id: "78FD6D87CAFD623A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			icon: { id: "spore:lacerator_spawnegg" }
+			id: "4EA476738FC967CC"
+			shape: "diamond"
+			tasks: [{
+				entity: "spore:lacerator"
+				id: "79DE5C7A1B0ACD0E"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 8.5d
+		}
+		{
+			icon: { id: "spore:plagued_spawnegg" }
+			id: "42F874E8E1803530"
+			shape: "diamond"
+			tasks: [{
+				entity: "spore:plagued"
+				id: "790790EC676F3777"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 8.5d
+		}
+		{
+			icon: { id: "spore:saugling_spawnegg" }
+			id: "514ADF963DB7E7F5"
+			shape: "diamond"
+			tasks: [{
+				entity: "spore:saugling"
+				id: "4EBF262E3E59A345"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 8.5d
+		}
+		{
+			icon: { id: "spore:bairn_spawnegg" }
+			id: "38816197888A3EC2"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:bairn"
+				id: "6B11256DF64D7874"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:gastgaber_spawnegg" }
+			id: "34B6315F8F166971"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:gastgaber"
+				id: "3313C4027223EDF5"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:illusion_spawnegg" }
+			id: "040BEF61796BD2EC"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:illusion"
+				id: "30564681F2E2C277"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:construct_spawnegg" }
+			id: "538C3160589D53F3"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:inf_contruct"
+				id: "58DABF32AFE1BBB1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:reaper_spawnegg" }
+			id: "2D91A32BC956F030"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:reaper"
+				id: "07E1007A2694443A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:scamper_spawnegg" }
+			id: "58B57B76E5822782"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:scamper"
+				id: "5588F6EA4AB88565"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:specter_spawnegg" }
+			id: "31ABF986D304CD58"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:specter"
+				id: "568D75FF75211FCB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:vanguard_spawnegg" }
+			id: "1106B420A66B9E8F"
+			shape: "rsquare"
+			tasks: [{
+				entity: "spore:vanguard"
+				id: "0CB859F71C1D8EE1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 10.5d
+		}
+		{
+			icon: { id: "spore:braurei_spawnegg" }
+			id: "196B7411E86EE187"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:braurei"
+				id: "1FCC2A9EB1F1E414"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:delusioner_spawnegg" }
+			id: "6FB156EC331D45D2"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:delusioner"
+				id: "379C9763B50DACE8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:hive_spawnegg" }
+			id: "45071B1DBE2187D8"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:hivetumor"
+				id: "7E6268207D947DFB"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:mound_spawnegg" }
+			id: "72B75DEBD1B60293"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:mound"
+				id: "6CFA7909B0E6F31C"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:proto_spawnegg" }
+			id: "79AE651A4C2950D4"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:proto"
+				id: "694368AA8ECB908F"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:umarmed_spawnegg" }
+			id: "37E622025C85B241"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:umarmed"
+				id: "7724FD0CE26DDCF2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:usurper_spawnegg" }
+			id: "4663CFAEBB70C346"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:usurper"
+				id: "3A31D2CD31DB2D63"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:verva_spawnegg" }
+			id: "557487B87425FD43"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:verva"
+				id: "63A522F913CE9825"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:vigil_spawnegg" }
+			id: "7C467372D544F024"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:vigil"
+				id: "2AFA1864D79DD427"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:reconstructor_spawnegg" }
+			id: "66FB44C52BB3D350"
+			shape: "pentagon"
+			tasks: [{
+				entity: "spore:reconstructor"
+				id: "24EFAAA3B318B0C1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 12.6d
+			y: 12.5d
+		}
+		{
+			icon: { id: "spore:gazen_spawnegg" }
+			id: "2F554D98B2E91226"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:gazenbreacher"
+				id: "527DA6AB4F6B2AE0"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:kraken_spawnegg" }
+			id: "4234AF2DEF33B60F"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:kraken"
+				id: "0C7EF15A774E13BE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.4d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:hinden_spawnegg" }
+			id: "16BCC16DE4B0237D"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:hindenburg"
+				id: "10AB7EEA556BF441"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.8d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:hohlfresser_spawnegg" }
+			id: "06F4B5C78D87BEE2"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:hohlfresser"
+				id: "03A3FE2F4DB02B4D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.2d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:howitzer_spawnegg" }
+			id: "14DF1771A0B3F97D"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:howitzer"
+				id: "6534A1FDBE204ECE"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.6d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:levi_spawnegg" }
+			id: "516B461E76F242AB"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:leviathan"
+				id: "44D1BA084F88BB15"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:sieger_spawnegg" }
+			id: "0C19FD91B774A9CE"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:sieger"
+				id: "197065EF3B92AF52"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.4d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:stahl_spawnegg" }
+			id: "0E01F214EFEA7392"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:stahl"
+				id: "60D9629626636F2D"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.8d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:verfall_spawnegg" }
+			id: "7815178EC7AB3B6B"
+			shape: "octagon"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:verfall"
+				id: "4DB7B80AED1B3AC3"
+				type: "kill"
+				value: 1L
+			}]
+			x: 11.2d
+			y: 14.5d
+		}
+		{
+			icon: { id: "spore:matriarch_spawnegg" }
+			id: "4353547EEF01DC3B"
+			shape: "gear"
+			size: 1.25d
+			tasks: [{
+				entity: "spore:matriarch"
+				id: "332116E718830C08"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 16.5d
+		}
+	]
+}

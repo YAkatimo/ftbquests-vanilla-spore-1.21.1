@@ -1,0 +1,330 @@
+{
+	chapter.423A11253C3933F7.title: "Vanilla Modern Exploration"
+	quest.6672177D22AA297C.title: "&6Vanilla Modern Exploration"
+	quest.6672177D22AA297C.quest_subtitle: "1.19 - 1.21 Exploration"
+	quest.5AB14BAF1FA91A03.title: "Sculk"
+	quest.5AB14BAF1FA91A03.quest_subtitle: "Deep Dark (1.19)"
+	quest.3FF6CED84A0F2FCC.title: "Sculk Catalyst"
+	quest.2D5EB89136129F5D.title: "Echo Shard"
+	quest.45EA21806F4BA9E9.title: "&3Recovery Compass"
+	quest.11C087B6FD5EEA7F.title: "Disc Fragment (5)"
+	quest.503568A4FC3F1355.title: "Music Disc 5"
+	quest.530313EF94EDD6D7.title: "&4Defeat the Warden"
+	quest.530313EF94EDD6D7.quest_subtitle: "Deep Dark Guardian"
+	quest.6078853086199410.title: "Brush"
+	quest.6078853086199410.quest_subtitle: "Archaeology (1.20)"
+	quest.45F651C16C48A843.title: "Decorated Pot"
+	quest.7964FB5A73752608.title: "&aSniffer Egg"
+	quest.0837DB8BD24B3B32.title: "Torchflower Seeds"
+	quest.3CDCA433D5B611DD.title: "Pitcher Pod"
+	quest.1780CE7078C2B456.title: "Trial Key"
+	quest.1780CE7078C2B456.quest_subtitle: "Trial Chambers (1.21)"
+	quest.4F4353910AF9E57B.title: "Defeat a Breeze"
+	quest.54C6429C5C021E2D.title: "Breeze Rod"
+	quest.4AB44391C83899BF.title: "Wind Charge"
+	quest.7061C2EFB00C5993.title: "Ominous Bottle"
+	quest.1121952831442BAC.title: "&dOminous Trial Key"
+	quest.00E5E35E3E26E723.title: "&5Heavy Core"
+	quest.320C218374181AF2.title: "&6Mace"
+	quest.320C218374181AF2.quest_subtitle: "Scales with fall distance"
+	quest.171EC60765158DC2.title: "Netherite Upgrade Template"
+	quest.171EC60765158DC2.quest_subtitle: "Smithing Templates"
+	quest.662E442B7CFAE9CC.title: "Flow Armor Trim"
+	quest.25EE237751B1A8BF.title: "Bolt Armor Trim"
+	quest.7418759437543C4F.title: "Ward Armor Trim"
+	quest.12640AEE42AF25A9.title: "Silence Armor Trim"
+	quest.244A345217BDF07F.title: "Sentry Armor Trim"
+	quest.24B2F4427377A85C.title: "Dune Armor Trim"
+	quest.55B7FCCD4E6A7AAD.title: "Coast Armor Trim"
+	quest.6C8A50679425AA95.title: "Wild Armor Trim"
+	quest.2B59D073FC87A74D.title: "Tide Armor Trim"
+	quest.702CACD60B70F386.title: "Rib Armor Trim"
+	quest.00ADEF446BEEF808.title: "Snout Armor Trim"
+	quest.3EE85BBA5A5080ED.title: "Spire Armor Trim"
+	chapter.0B23E2869A741926.title: "Fungal Infection: Spore"
+	quest.5183EE200CE18A62.title: "&2First Infected Encounter"
+	quest.5183EE200CE18A62.quest_subtitle: "Fungal Infection: Spore"
+	quest.67CE5322DB2FD056.title: "Biomass"
+	quest.043A98DDBC5D709D.title: "Biomass Lump"
+	quest.72EB6A51E206272A.title: "Mutated Fiber"
+	quest.274127ABEC42F678.title: "&aLiving Core"
+	quest.289A59741F7420EB.title: "Scanner"
+	quest.6EE424201CBDE23F.title: "&eSurgery Table"
+	quest.46C143D4AB31AD9B.title: "Incubator"
+	quest.7B49923149249927.title: "Zoaholic"
+	quest.6158222F1BA8BCF6.title: "TOD"
+	quest.78DC9373663DBC4D.title: "Gas Mask"
+	quest.78DC9373663DBC4D.quest_subtitle: "Protection"
+	quest.792229A38B328905.title: "Respirator"
+	quest.6F94529AD521BC36.title: "&bCDU"
+	quest.6F94529AD521BC36.quest_subtitle: "Containment"
+	quest.51E2DA4330CA8C5C.title: "&bPCI"
+	quest.09BDF1340403ACFC.title: "Claw"
+	quest.6CAE7C56B49E4544.title: "Armor Plate"
+	quest.22365CBFF98E6E20.title: "Compound"
+	quest.26A6F6C5F8DA0F5D.title: "Compound Plate"
+	quest.2EE529376D8A1E2C.title: "Syringe"
+	quest.5897DA860DD18CFD.title: "Syringe Gun"
+	quest.1C02AE3B865D111E.title: "Evolution Syringe"
+	quest.11D00133DCE073F0.title: "Mutation Syringe"
+	quest.4B33A9C19546D25B.title: "Infected Greatsword"
+	quest.27ED42BA177AD8F8.title: "Infected Halberd"
+	quest.13B9431DB264A20C.title: "Infected Scythe"
+	quest.6DD2148EB7DC4E22.title: "Reaver"
+	quest.13E806503BCDF3BE.title: "Infected Maul"
+	quest.3E221E98C3839F3B.title: "Infected Bow"
+	quest.1456AA0BBD1FDE43.title: "Infected Crossbow"
+	quest.25AF0833D3EE8D98.title: "Infected Shield"
+	quest.711134B641746F07.title: "Living Helmet"
+	quest.0A85B82175875DBF.title: "Living Chestplate"
+	quest.5669D0447404202B.title: "Living Leggings"
+	quest.4B9A7851BB00BFC5.title: "Living Boots"
+	quest.3CF1BCA76CD04555.title: "Plated Helmet"
+	quest.71F5AF4F518304AF.title: "Plated Chestplate"
+	quest.5BE26E7F758560D9.title: "Plated Leggings"
+	quest.459079DEB11DE0EE.title: "Plated Boots"
+	quest.4B8BA7C45E1CD8E3.title: "Fungal Wing"
+	quest.1462EA00A6CAF0D0.title: "&dReforged Elytron"
+	quest.144B2CFDB3808376.title: "Cerebrum"
+	quest.7FCF004075B3C65B.title: "Mutated Heart"
+	quest.78BB5D07004D825B.title: "&cAmalgamated Heart"
+	quest.231BF575E62241A7.title: "&5Matriarch Neocortex Fragment"
+	quest.277BBCE10D1581F7.title: "&4Defeat Inquisitor"
+	quest.17D0726E1C3900EA.title: "&4Defeat Howitzer"
+	quest.290413616F3201D8.title: "&4Defeat Hindenburg"
+	chapter.3DBC1E564295CABB.title: "Spore Bestiary"
+	quest.04FBA0CB30564CF2.title: "&aInfected Adventurer"
+	quest.04FBA0CB30564CF2.quest_subtitle: "Infected"
+	quest.04FBA0CB30564CF2.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f21 (x10.5 hearts)", "&9Armor: &f2 (x1 bars)", "&4Damage: &f4 (x2 hearts)", "&8ID: spore:inf_player"]
+	quest.1FB70EA532419DA4.title: "&aInfected Diseased Villager"
+	quest.1FB70EA532419DA4.quest_subtitle: "Infected"
+	quest.1FB70EA532419DA4.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_diseased_villager"]
+	quest.4B59B2D1DB080887.title: "&aInfected Drowned"
+	quest.4B59B2D1DB080887.quest_subtitle: "Infected"
+	quest.4B59B2D1DB080887.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f16 (x8 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f5 (x2.5 hearts)", "&8ID: spore:inf_drowned"]
+	quest.74809F3EC64F4A7E.title: "&aInfected Human"
+	quest.74809F3EC64F4A7E.quest_subtitle: "Infected"
+	quest.74809F3EC64F4A7E.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f15 (x7.5 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_human"]
+	quest.700A4E1BB1975165.title: "&aInfected Husk"
+	quest.700A4E1BB1975165.quest_subtitle: "Infected"
+	quest.700A4E1BB1975165.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f21 (x10.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_husk"]
+	quest.2D499CA7E6B4F389.title: "&aInfected Pillager"
+	quest.2D499CA7E6B4F389.quest_subtitle: "Infected"
+	quest.2D499CA7E6B4F389.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f2 (x1 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_pillager"]
+	quest.64894DF899198E05.title: "&aInfected Scientist"
+	quest.64894DF899198E05.quest_subtitle: "Infected"
+	quest.64894DF899198E05.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_hazmat"]
+	quest.6CEADD0C26BFA19A.title: "&aInfected Villager"
+	quest.6CEADD0C26BFA19A.quest_subtitle: "Infected"
+	quest.6CEADD0C26BFA19A.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_villager"]
+	quest.60D5D3B8D1A48E2C.title: "&aInfected Wandering Trader"
+	quest.60D5D3B8D1A48E2C.quest_subtitle: "Infected"
+	quest.60D5D3B8D1A48E2C.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:inf_wanderer"]
+	quest.05AE6117B372AE8F.title: "&aInfected Witch"
+	quest.05AE6117B372AE8F.quest_subtitle: "Infected"
+	quest.05AE6117B372AE8F.quest_desc: ["&7Category: &fInfected | &7Threat: &aLow&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &f4 (x2 hearts)", "&8ID: spore:inf_witch"]
+	quest.4CB809B23F00FBC1.title: "&6Bloater"
+	quest.4CB809B23F00FBC1.quest_subtitle: "Evolved"
+	quest.4CB809B23F00FBC1.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f40 (x20 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:bloater"]
+	quest.1B8B90D6CE83BB3C.title: "&6Braiomil"
+	quest.1B8B90D6CE83BB3C.quest_subtitle: "Evolved"
+	quest.1B8B90D6CE83BB3C.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f8 (x4 hearts)", "&8ID: spore:braiomil"]
+	quest.72BEC95C7141EA3F.title: "&6Brute"
+	quest.72BEC95C7141EA3F.quest_subtitle: "Evolved"
+	quest.72BEC95C7141EA3F.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f70 (x35 hearts)", "&9Armor: &f15 (x7.5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:brute"]
+	quest.2B15B92904147EC9.title: "&6Charger"
+	quest.2B15B92904147EC9.quest_subtitle: "Evolved"
+	quest.2B15B92904147EC9.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f55 (x27.5 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &fSpecial", "&8ID: spore:charger"]
+	quest.14FFFC1DDCE33809.title: "&6Chemist"
+	quest.14FFFC1DDCE33809.quest_subtitle: "Evolved"
+	quest.14FFFC1DDCE33809.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f30 (x15 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:chemist"]
+	quest.726DE9EB46E5039C.title: "&6Conductor"
+	quest.726DE9EB46E5039C.quest_subtitle: "Evolved"
+	quest.726DE9EB46E5039C.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:conductor"]
+	quest.321A6C6A0D04938A.title: "&6Gargoyle"
+	quest.321A6C6A0D04938A.quest_subtitle: "Evolved"
+	quest.321A6C6A0D04938A.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &f8 (x4 hearts)", "&8ID: spore:gargoyle"]
+	quest.57D7DEBA1EA31A66.title: "&6Gorgon"
+	quest.57D7DEBA1EA31A66.quest_subtitle: "Evolved"
+	quest.57D7DEBA1EA31A66.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f50 (x25 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f8 (x4 hearts)", "&8ID: spore:gorgon"]
+	quest.67D6A136F09C4357.title: "&6Griefer"
+	quest.67D6A136F09C4357.quest_subtitle: "Evolved"
+	quest.67D6A136F09C4357.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f45 (x22.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f5 (x2.5 hearts)", "&8ID: spore:griefer"]
+	quest.40376B44DD73E716.title: "&6Howler"
+	quest.40376B44DD73E716.quest_subtitle: "Evolved"
+	quest.40376B44DD73E716.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f32 (x16 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f5 (x2.5 hearts)", "&8ID: spore:howler"]
+	quest.74D009E23FA62BAB.title: "&6Inebriater"
+	quest.74D009E23FA62BAB.quest_subtitle: "Evolved"
+	quest.74D009E23FA62BAB.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f30 (x15 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:inebriater"]
+	quest.718C1D6CF8371E81.title: "&6Infected Evoker"
+	quest.718C1D6CF8371E81.quest_subtitle: "Evolved"
+	quest.718C1D6CF8371E81.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:inf_evoker"]
+	quest.26C7F9DCBA64D08F.title: "&6Infected Vindicator"
+	quest.26C7F9DCBA64D08F.quest_subtitle: "Evolved"
+	quest.26C7F9DCBA64D08F.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f28 (x14 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:inf_vindicator"]
+	quest.0CC71BFEA7F38FB8.title: "&6Jagdhund"
+	quest.0CC71BFEA7F38FB8.quest_subtitle: "Evolved"
+	quest.0CC71BFEA7F38FB8.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:jagd"]
+	quest.75FAF8B6C4D044C6.title: "&6Knight"
+	quest.75FAF8B6C4D044C6.quest_subtitle: "Evolved"
+	quest.75FAF8B6C4D044C6.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f7 (x3.5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:knight"]
+	quest.434D0502B416D08E.title: "&6Leaper"
+	quest.434D0502B416D08E.quest_subtitle: "Evolved"
+	quest.434D0502B416D08E.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f40 (x20 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f8 (x4 hearts)", "&8ID: spore:leaper"]
+	quest.06021C3CC90A9F2A.title: "&6Mephitic"
+	quest.06021C3CC90A9F2A.quest_subtitle: "Evolved"
+	quest.06021C3CC90A9F2A.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:mephitic"]
+	quest.0EB21E52E3C87036.title: "&6Naiad"
+	quest.0EB21E52E3C87036.quest_subtitle: "Evolved"
+	quest.0EB21E52E3C87036.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:naiad"]
+	quest.21A1F26FCA1456C3.title: "&6Nuckelavee"
+	quest.21A1F26FCA1456C3.quest_subtitle: "Evolved"
+	quest.21A1F26FCA1456C3.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f55 (x27.5 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &fSpecial", "&8ID: spore:nuclea"]
+	quest.4CEE17466B197D04.title: "&6Phayres"
+	quest.4CEE17466B197D04.quest_subtitle: "Evolved"
+	quest.4CEE17466B197D04.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:busser"]
+	quest.4C24DEAF2A13C3BF.title: "&6Protector"
+	quest.4C24DEAF2A13C3BF.quest_subtitle: "Evolved"
+	quest.4C24DEAF2A13C3BF.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f50 (x25 hearts)", "&9Armor: &f12 (x6 bars)", "&4Damage: &fSpecial", "&8ID: spore:protector"]
+	quest.16DC6E87CEC78B14.title: "&6Scavenger"
+	quest.16DC6E87CEC78B14.quest_subtitle: "Evolved"
+	quest.16DC6E87CEC78B14.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:scavenger"]
+	quest.53F228D8B0C6AB85.title: "&6Slasher"
+	quest.53F228D8B0C6AB85.quest_subtitle: "Evolved"
+	quest.53F228D8B0C6AB85.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f2 (x1 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:slasher"]
+	quest.07FE847B80F8838A.title: "&6Spitter"
+	quest.07FE847B80F8838A.quest_subtitle: "Evolved"
+	quest.07FE847B80F8838A.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f15 (x7.5 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:spitter"]
+	quest.198519A6D1D7D967.title: "&6Stalker"
+	quest.198519A6D1D7D967.quest_subtitle: "Evolved"
+	quest.198519A6D1D7D967.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f55 (x27.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:stalker"]
+	quest.65647C961002C720.title: "&6Verdathorn"
+	quest.65647C961002C720.quest_subtitle: "Evolved"
+	quest.65647C961002C720.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f40 (x20 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:thorn"]
+	quest.0AD593815E6DB3D0.title: "&6Volatile"
+	quest.0AD593815E6DB3D0.quest_subtitle: "Evolved"
+	quest.0AD593815E6DB3D0.quest_desc: ["&7Category: &fEvolved | &7Threat: &6Medium-High&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f4 (x2 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:volatile"]
+	quest.278A37EE7FFA850E.title: "&cAxtwerfer"
+	quest.278A37EE7FFA850E.quest_subtitle: "Hyper Evolved"
+	quest.278A37EE7FFA850E.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f80 (x40 hearts)", "&9Armor: &f7 (x3.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:hvindicator"]
+	quest.03118B5410E0D6AD.title: "&cBerserker"
+	quest.03118B5410E0D6AD.quest_subtitle: "Hyper Evolved"
+	quest.03118B5410E0D6AD.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f110 (x55 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &fSpecial", "&8ID: spore:berserker"]
+	quest.53A14FB6546A0C9C.title: "&cBrotkatze"
+	quest.53A14FB6546A0C9C.quest_subtitle: "Hyper Evolved"
+	quest.53A14FB6546A0C9C.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f70 (x35 hearts)", "&9Armor: &f5 (x2.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:brot"]
+	quest.4494E5FE759EFD84.title: "&cGroberfub"
+	quest.4494E5FE759EFD84.quest_subtitle: "Hyper Evolved"
+	quest.4494E5FE759EFD84.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f75 (x37.5 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &fSpecial", "&8ID: spore:grober"]
+	quest.4786C0D9AC75E348.title: "&cHexenmeister"
+	quest.4786C0D9AC75E348.quest_subtitle: "Hyper Evolved"
+	quest.4786C0D9AC75E348.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f80 (x40 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &fSpecial", "&8ID: spore:hevoker"]
+	quest.5F9DD154F532383E.title: "&cHollenhund"
+	quest.5F9DD154F532383E.quest_subtitle: "Hyper Evolved"
+	quest.5F9DD154F532383E.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f65 (x32.5 hearts)", "&9Armor: &f7 (x3.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:hollen"]
+	quest.51C407C21E11C757.title: "&cInquisitor"
+	quest.51C407C21E11C757.quest_subtitle: "Hyper Evolved"
+	quest.51C407C21E11C757.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f60 (x30 hearts)", "&9Armor: &f7 (x3.5 bars) - 21 (x10.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:inquisitor"]
+	quest.5CFD1317F3841709.title: "&cOgre"
+	quest.5CFD1317F3841709.quest_subtitle: "Hyper Evolved"
+	quest.5CFD1317F3841709.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f100 (x50 hearts)", "&9Armor: &f12 (x6 bars)", "&4Damage: &fSpecial", "&8ID: spore:ogre"]
+	quest.3B77789AA0FC0125.title: "&cWendigo"
+	quest.3B77789AA0FC0125.quest_subtitle: "Hyper Evolved"
+	quest.3B77789AA0FC0125.quest_desc: ["&7Category: &fHyper Evolved | &7Threat: &cVery High&r", "&cHP: &f75 (x30 hearts)", "&9Armor: &f8 (x37.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:wendigo"]
+	quest.1E3ECDA507C36F2E.title: "&cBioblob"
+	quest.1E3ECDA507C36F2E.quest_subtitle: "Experiments"
+	quest.1E3ECDA507C36F2E.quest_desc: ["&7Category: &fExperiments | &7Threat: &cHigh&r", "&cHP: &f50 (x25 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:biobloob"]
+	quest.4EA476738FC967CC.title: "&cLacerator"
+	quest.4EA476738FC967CC.quest_subtitle: "Experiments"
+	quest.4EA476738FC967CC.quest_desc: ["&7Category: &fExperiments | &7Threat: &cHigh&r", "&cHP: &f30 (x15 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &f6 (x3 hearts)", "&8ID: spore:lacerator"]
+	quest.42F874E8E1803530.title: "&cPlagued"
+	quest.42F874E8E1803530.quest_subtitle: "Experiments"
+	quest.42F874E8E1803530.quest_desc: ["&7Category: &fExperiments | &7Threat: &cHigh&r", "&cHP: &f15 (x7.5 hearts)", "&9Armor: &f5 (x2.5 bars)", "&4Damage: &f5 (x2.5 hearts)", "&8ID: spore:plagued"]
+	quest.514ADF963DB7E7F5.title: "&cSaugling"
+	quest.514ADF963DB7E7F5.quest_subtitle: "Experiments"
+	quest.514ADF963DB7E7F5.quest_desc: ["&7Category: &fExperiments | &7Threat: &cHigh&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f5 (x2.5 bars)", "&4Damage: &f7 (x3.5 hearts)", "&8ID: spore:saugling"]
+	quest.38816197888A3EC2.title: "&aBairn"
+	quest.38816197888A3EC2.quest_subtitle: "Abnormal"
+	quest.38816197888A3EC2.quest_desc: ["&7Category: &fAbnormal | &7Threat: &aLow&r", "&cHP: &f12 (x6 hearts)", "&9Armor: &f1 (x0.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:bairn"]
+	quest.34B6315F8F166971.title: "&6Gastgeber"
+	quest.34B6315F8F166971.quest_subtitle: "Abnormal"
+	quest.34B6315F8F166971.quest_desc: ["&7Category: &fAbnormal | &7Threat: &6Medium-High&r", "&cHP: &f70 (x35 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &fSpecial", "&8ID: spore:gastgaber"]
+	quest.040BEF61796BD2EC.title: "&7Hallucination"
+	quest.040BEF61796BD2EC.quest_subtitle: "Abnormal"
+	quest.040BEF61796BD2EC.quest_desc: ["&7Category: &fAbnormal | &7Threat: &7Unknown&r", "&cHP: &f10 (x5 hearts)", "&9Armor: &f0 (x0 bars)", "&4Damage: &f1 (x0.5 hearts)", "&8ID: spore:illusion"]
+	quest.538C3160589D53F3.title: "&7Infested Construct"
+	quest.538C3160589D53F3.quest_subtitle: "Abnormal"
+	quest.538C3160589D53F3.quest_desc: ["&7Category: &fAbnormal | &7Threat: &7Unknown&r", "&cHP: &f60 (x30 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f15 (x7.5 hearts)", "&8ID: spore:inf_contruct"]
+	quest.2D91A32BC956F030.title: "&7Reaper"
+	quest.2D91A32BC956F030.quest_subtitle: "Abnormal"
+	quest.2D91A32BC956F030.quest_desc: ["&7Category: &fAbnormal | &7Threat: &7Unknown&r", "&cHP: &f80 (x40 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:reaper"]
+	quest.58B57B76E5822782.title: "&6Scamper"
+	quest.58B57B76E5822782.quest_subtitle: "Abnormal"
+	quest.58B57B76E5822782.quest_desc: ["&7Category: &fAbnormal | &7Threat: &6Medium-High&r", "&cHP: &f25 (x12.5 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:scamper"]
+	quest.31ABF986D304CD58.title: "&7Specter"
+	quest.31ABF986D304CD58.quest_subtitle: "Abnormal"
+	quest.31ABF986D304CD58.quest_desc: ["&7Category: &fAbnormal | &7Threat: &7Unknown&r", "&cHP: &f70 (x35 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &fSpecial", "&8ID: spore:specter"]
+	quest.1106B420A66B9E8F.title: "&7Vanguard"
+	quest.1106B420A66B9E8F.quest_subtitle: "Abnormal"
+	quest.1106B420A66B9E8F.quest_desc: ["&7Category: &fAbnormal | &7Threat: &7Unknown&r", "&cHP: &f110 (x55 hearts)", "&9Armor: &f8 (x4 bars)", "&4Damage: &f12 (x6 hearts)", "&8ID: spore:vanguard"]
+	quest.196B7411E86EE187.title: "&7Braurei"
+	quest.196B7411E86EE187.quest_subtitle: "Organoids"
+	quest.196B7411E86EE187.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f80 (x40 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &fSpecial", "&8ID: spore:braurei"]
+	quest.6FB156EC331D45D2.title: "&7Delusioner"
+	quest.6FB156EC331D45D2.quest_subtitle: "Organoids"
+	quest.6FB156EC331D45D2.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f35 (x17.5 hearts)", "&9Armor: &f2 (x1 bar)", "&4Damage: &fSpecial", "&8ID: spore:delusioner"]
+	quest.45071B1DBE2187D8.title: "&7Hivetumor"
+	quest.45071B1DBE2187D8.quest_subtitle: "Organoids"
+	quest.45071B1DBE2187D8.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f50 (x25 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &fSpecial", "&8ID: spore:hivetumor"]
+	quest.72B75DEBD1B60293.title: "&7Flesh Mound"
+	quest.72B75DEBD1B60293.quest_subtitle: "Organoids"
+	quest.72B75DEBD1B60293.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f1 (x0.5 hearts)", "&9Armor: &fUnknown", "&4Damage: &fSpecial", "&8ID: spore:mound"]
+	quest.79AE651A4C2950D4.title: "&7Proto Hivemind"
+	quest.79AE651A4C2950D4.quest_subtitle: "Organoids"
+	quest.79AE651A4C2950D4.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f100 (x50 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &fSpecial", "&8ID: spore:proto"]
+	quest.37E622025C85B241.title: "&7Umarmer"
+	quest.37E622025C85B241.quest_subtitle: "Organoids"
+	quest.37E622025C85B241.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f70 (x35 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &f10 (x5 hearts)", "&8ID: spore:umarmed"]
+	quest.4663CFAEBB70C346.title: "&7Usurper"
+	quest.4663CFAEBB70C346.quest_subtitle: "Organoids"
+	quest.4663CFAEBB70C346.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f60 (x30 hearts)", "&9Armor: &f6 (x3 bars)", "&4Damage: &fSpecial", "&8ID: spore:usurper"]
+	quest.557487B87425FD43.title: "&7Verwahrung"
+	quest.557487B87425FD43.quest_subtitle: "Organoids"
+	quest.557487B87425FD43.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f20 (x10 hearts)", "&9Armor: &f2 (x1 bar)", "&4Damage: &fSpecial", "&8ID: spore:verva"]
+	quest.7C467372D544F024.title: "&7Vigil"
+	quest.7C467372D544F024.quest_subtitle: "Organoids"
+	quest.7C467372D544F024.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &f60 (x30 hearts)", "&9Armor: &f5 (x2.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:vigil"]
+	quest.66FB44C52BB3D350.title: "&7Womb"
+	quest.66FB44C52BB3D350.quest_subtitle: "Organoids"
+	quest.66FB44C52BB3D350.quest_desc: ["&7Category: &fOrganoids | &7Threat: &7Variable&r", "&cHP: &fUnknown", "&9Armor: &fUnknown", "&4Damage: &fSpecial", "&8ID: spore:reconstructor"]
+	quest.2F554D98B2E91226.title: "&7GazenBreacher"
+	quest.2F554D98B2E91226.quest_subtitle: "Calamities"
+	quest.2F554D98B2E91226.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f350 (x175 hearts)", "&9Armor: &f3.75 (x1.875 bars)", "&4Damage: &fSpecial", "&8ID: spore:gazenbreacher"]
+	quest.4234AF2DEF33B60F.title: "&7Grakensenker"
+	quest.4234AF2DEF33B60F.quest_subtitle: "Calamities"
+	quest.4234AF2DEF33B60F.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f400 (x200 hearts)", "&9Armor: &fUnknown", "&4Damage: &fSpecial", "&8ID: spore:kraken"]
+	quest.16BCC16DE4B0237D.title: "&7Hindenburg"
+	quest.16BCC16DE4B0237D.quest_subtitle: "Calamities"
+	quest.16BCC16DE4B0237D.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f400 (x200 hearts)", "&9Armor: &f5 (x2.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:hindenburg"]
+	quest.06F4B5C78D87BEE2.title: "&7Hohlfresser"
+	quest.06F4B5C78D87BEE2.quest_subtitle: "Calamities"
+	quest.06F4B5C78D87BEE2.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f250 (x125 hearts)", "&9Armor: &f25 (x12.5 bars)", "&4Damage: &f20 (x10 hearts)", "&8ID: spore:hohlfresser"]
+	quest.14DF1771A0B3F97D.title: "&7Howitzer"
+	quest.14DF1771A0B3F97D.quest_subtitle: "Calamities"
+	quest.14DF1771A0B3F97D.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f500 (x250 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f15 (x7.5 hearts)", "&8ID: spore:howitzer"]
+	quest.516B461E76F242AB.title: "&7Leviathan"
+	quest.516B461E76F242AB.quest_subtitle: "Calamities"
+	quest.516B461E76F242AB.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f450 (x225 hearts)", "&9Armor: &fUnknown", "&4Damage: &fSpecial", "&8ID: spore:leviathan"]
+	quest.0C19FD91B774A9CE.title: "&7Sieger"
+	quest.0C19FD91B774A9CE.quest_subtitle: "Calamities"
+	quest.0C19FD91B774A9CE.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f300 (x150 hearts)", "&9Armor: &f6.25 (x3.125 bars)", "&4Damage: &f0 (x0 hearts)", "&8ID: spore:sieger"]
+	quest.0E01F214EFEA7392.title: "&7Stahlmorder"
+	quest.0E01F214EFEA7392.quest_subtitle: "Calamities"
+	quest.0E01F214EFEA7392.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f200 (x100 hearts)", "&9Armor: &f10 (x5 bars)", "&4Damage: &f35 (x17.5 hearts)", "&8ID: spore:stahl"]
+	quest.7815178EC7AB3B6B.title: "&7Verfalldrache"
+	quest.7815178EC7AB3B6B.quest_subtitle: "Calamities"
+	quest.7815178EC7AB3B6B.quest_desc: ["&7Category: &fCalamities | &7Threat: &7RUN&r", "&cHP: &f300 (x150 hearts)", "&9Armor: &f3 (x1.5 bars)", "&4Damage: &fSpecial", "&8ID: spore:verfall"]
+	quest.4353547EEF01DC3B.title: "&7Matriarch"
+	quest.4353547EEF01DC3B.quest_subtitle: "Divinity"
+	quest.4353547EEF01DC3B.quest_desc: ["&7Category: &fDivinity | &7Threat: &7Variable&r", "&cHP: &fN/A (xN/A hearts)", "&9Armor: &fN/A (xN/A bars)", "&4Damage: &fSpecial", "&8ID: spore:matriarch"]
+}

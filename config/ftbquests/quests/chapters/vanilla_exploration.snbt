@@ -1,0 +1,428 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "vanilla_exploration"
+	group: ""
+	icon: {
+		id: "minecraft:mace"
+	}
+	id: "423A11253C3933F7"
+	images: [ ]
+	order_index: 6
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6672177D22AA297C"
+			shape: "hexagon"
+			size: 1.4d
+			tasks: [{
+				id: "32F9A92EE06DC61E"
+				item: { count: 1, id: "minecraft:compass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6672177D22AA297C"]
+			id: "5AB14BAF1FA91A03"
+			shape: "circle"
+			tasks: [{
+				id: "48C9E0F6AC4EFC51"
+				item: { count: 1, id: "minecraft:sculk" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5AB14BAF1FA91A03"]
+			id: "3FF6CED84A0F2FCC"
+			shape: "circle"
+			tasks: [{
+				id: "17BB26D2731AD4FE"
+				item: { count: 1, id: "minecraft:sculk_catalyst" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3FF6CED84A0F2FCC"]
+			id: "2D5EB89136129F5D"
+			shape: "circle"
+			tasks: [{
+				id: "021B8CB3CFA771F3"
+				item: { count: 1, id: "minecraft:echo_shard" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D5EB89136129F5D"]
+			id: "45EA21806F4BA9E9"
+			shape: "diamond"
+			tasks: [{
+				id: "4A41C7C3E2CEF281"
+				item: { count: 1, id: "minecraft:recovery_compass" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2D5EB89136129F5D"]
+			id: "11C087B6FD5EEA7F"
+			shape: "circle"
+			tasks: [{
+				id: "756E698C0C81DFC2"
+				item: { count: 9, id: "minecraft:disc_fragment_5" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["11C087B6FD5EEA7F"]
+			id: "503568A4FC3F1355"
+			shape: "circle"
+			tasks: [{
+				id: "1A2CC433D82C8BE4"
+				item: { count: 1, id: "minecraft:music_disc_5" }
+				type: "item"
+			}]
+			x: -7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5AB14BAF1FA91A03"]
+			icon: { id: "minecraft:sculk_shrieker" }
+			id: "530313EF94EDD6D7"
+			shape: "rsquare"
+			tasks: [{
+				entity: "minecraft:warden"
+				id: "20FF400D05AD6F48"
+				type: "kill"
+				value: 1L
+			}]
+			x: -4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6672177D22AA297C"]
+			id: "6078853086199410"
+			shape: "circle"
+			tasks: [{
+				id: "5A88102D69EF4EF2"
+				item: { count: 1, id: "minecraft:brush" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6078853086199410"]
+			id: "45F651C16C48A843"
+			shape: "circle"
+			tasks: [{
+				id: "694FCA778CA642AB"
+				item: { count: 1, id: "minecraft:decorated_pot" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6078853086199410"]
+			id: "7964FB5A73752608"
+			shape: "diamond"
+			tasks: [{
+				id: "57CE462FDC57904F"
+				item: { count: 1, id: "minecraft:sniffer_egg" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7964FB5A73752608"]
+			id: "0837DB8BD24B3B32"
+			shape: "circle"
+			tasks: [{
+				id: "3BEE26BC13DD8E84"
+				item: { count: 1, id: "minecraft:torchflower_seeds" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7964FB5A73752608"]
+			id: "3CDCA433D5B611DD"
+			shape: "circle"
+			tasks: [{
+				id: "36BA84D1C8D3115A"
+				item: { count: 1, id: "minecraft:pitcher_pod" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 4.2d
+		}
+		{
+			dependencies: ["6672177D22AA297C"]
+			id: "1780CE7078C2B456"
+			shape: "circle"
+			tasks: [{
+				id: "541FC0D17FCEF526"
+				item: { count: 1, id: "minecraft:trial_key" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1780CE7078C2B456"]
+			icon: { id: "minecraft:breeze_rod" }
+			id: "4F4353910AF9E57B"
+			shape: "circle"
+			tasks: [{
+				entity: "minecraft:breeze"
+				id: "4A745280F9802A1A"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4F4353910AF9E57B"]
+			id: "54C6429C5C021E2D"
+			shape: "circle"
+			tasks: [{
+				id: "3CC0125FFBD86FD7"
+				item: { count: 1, id: "minecraft:breeze_rod" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["54C6429C5C021E2D"]
+			id: "4AB44391C83899BF"
+			shape: "circle"
+			tasks: [{
+				id: "64CF36550EFC208F"
+				item: { count: 1, id: "minecraft:wind_charge" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1780CE7078C2B456"]
+			id: "7061C2EFB00C5993"
+			shape: "circle"
+			tasks: [{
+				id: "241A9D4450598ADA"
+				item: { count: 1, id: "minecraft:ominous_bottle" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["7061C2EFB00C5993"]
+			id: "1121952831442BAC"
+			shape: "circle"
+			tasks: [{
+				id: "372BCFB7635196D4"
+				item: { count: 1, id: "minecraft:ominous_trial_key" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["1121952831442BAC"]
+			id: "00E5E35E3E26E723"
+			shape: "diamond"
+			tasks: [{
+				id: "0476331B7EF7C874"
+				item: { count: 1, id: "minecraft:heavy_core" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["00E5E35E3E26E723", "54C6429C5C021E2D"]
+			id: "320C218374181AF2"
+			shape: "hexagon"
+			size: 1.2d
+			tasks: [{
+				id: "2E8FDD44CA896199"
+				item: { count: 1, id: "minecraft:mace" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["6672177D22AA297C"]
+			id: "171EC60765158DC2"
+			shape: "rsquare"
+			tasks: [{
+				id: "65BE7173D716F68E"
+				item: { count: 1, id: "minecraft:netherite_upgrade_smithing_template" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "662E442B7CFAE9CC"
+			shape: "circle"
+			tasks: [{
+				id: "2AA4B221D2233F8D"
+				item: { count: 1, id: "minecraft:flow_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.2d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "25EE237751B1A8BF"
+			shape: "circle"
+			tasks: [{
+				id: "603A820B5B7FBE8F"
+				item: { count: 1, id: "minecraft:bolt_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 1.2d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "7418759437543C4F"
+			shape: "circle"
+			tasks: [{
+				id: "06B3DA5C20472916"
+				item: { count: 1, id: "minecraft:ward_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 1.2d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "12640AEE42AF25A9"
+			shape: "circle"
+			tasks: [{
+				id: "7D1605C6923A36A4"
+				item: { count: 1, id: "minecraft:silence_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 1.2d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "244A345217BDF07F"
+			shape: "circle"
+			tasks: [{
+				id: "1D68AC014393A7D6"
+				item: { count: 1, id: "minecraft:sentry_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.4d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "24B2F4427377A85C"
+			shape: "circle"
+			tasks: [{
+				id: "40D528ABECE09D7E"
+				item: { count: 1, id: "minecraft:dune_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 2.4d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "55B7FCCD4E6A7AAD"
+			shape: "circle"
+			tasks: [{
+				id: "02CEDEB758757E0C"
+				item: { count: 1, id: "minecraft:coast_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 2.4d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "6C8A50679425AA95"
+			shape: "circle"
+			tasks: [{
+				id: "13F2E4DFBA833293"
+				item: { count: 1, id: "minecraft:wild_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 2.4d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "2B59D073FC87A74D"
+			shape: "circle"
+			tasks: [{
+				id: "1ABAED37E19CAB30"
+				item: { count: 1, id: "minecraft:tide_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "702CACD60B70F386"
+			shape: "circle"
+			tasks: [{
+				id: "5E20130529067148"
+				item: { count: 1, id: "minecraft:rib_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 5.2d
+			y: 3.6d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "00ADEF446BEEF808"
+			shape: "circle"
+			tasks: [{
+				id: "21DCFAE3EEB68EF7"
+				item: { count: 1, id: "minecraft:snout_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 6.4d
+			y: 3.6d
+		}
+		{
+			dependencies: ["171EC60765158DC2"]
+			id: "3EE85BBA5A5080ED"
+			shape: "circle"
+			tasks: [{
+				id: "3D5CBEC6A433F4E1"
+				item: { count: 1, id: "minecraft:spire_armor_trim_smithing_template" }
+				type: "item"
+			}]
+			x: 7.6d
+			y: 3.6d
+		}
+	]
+}
